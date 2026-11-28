@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-08-31T17:42Z",
-    "mode": "main",
-    "per_source": {
-      "microsoft": {
-        "fetched": 215,
-        "title_ok": 114,
-        "loc_ok": 114,
-        "new": 0,
-        "emailed": 0
-      },
-      "amazon": {
-        "fetched": 300,
-        "title_ok": 283,
-        "loc_ok": 283,
-        "new": 0,
-        "emailed": 0
-      },
-      "nvidia": {
-        "fetched": 30,
-        "title_ok": 29,
-        "loc_ok": 29,
-        "new": 0,
-        "emailed": 0
-      },
-      "goldman_sachs": {
-        "fetched": 0,
-        "title_ok": 0,
-        "loc_ok": 0,
-        "new": 0,
-        "emailed": 0
-      },
-      "ibm": {
-        "fetched": 37,
-        "title_ok": 30,
-        "loc_ok": 13,
-        "new": 0,
-        "emailed": 0
-      },
-      "oracle": {
-        "fetched": 0,
-        "title_ok": 0,
-        "loc_ok": 0,
-        "new": 0,
-        "emailed": 0
-      }
-    },
-    "duration_s": 18.9,
-    "cursor": null
-  },
-  {
     "ts": "2026-08-31T17:51Z",
     "mode": "main",
     "per_source": {
@@ -30693,5 +30643,34 @@
     },
     "duration_s": 20.5,
     "cursor": 2140
+  },
+  {
+    "ts": "2026-11-28T23:39Z",
+    "mode": "boards",
+    "per_source": {
+      "ashby": {
+        "fetched": 1980,
+        "title_ok": 651,
+        "loc_ok": 232,
+        "new": 0,
+        "emailed": 0
+      },
+      "greenhouse": {
+        "fetched": 4140,
+        "title_ok": 1015,
+        "loc_ok": 621,
+        "new": 0,
+        "emailed": 0
+      },
+      "lever": {
+        "fetched": 897,
+        "title_ok": 375,
+        "loc_ok": 130,
+        "new": 0,
+        "emailed": 0
+      }
+    },
+    "duration_s": 7.9,
+    "cursor": 0
   }
 ]
