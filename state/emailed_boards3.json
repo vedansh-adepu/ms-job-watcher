@@ -665286,5 +665286,44 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-11-25T19:39:28.990109+00:00",
     "emailed_utc": "2026-11-25T19:39:28.990109+00:00"
+  },
+  {
+    "job_id": "workday:hitt:hitt:req:JR102983",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Hitt",
+    "title": "Robotics Software Engineer - Construction",
+    "location": "Falls Church, VA",
+    "posted": "Posted 24 Days Ago",
+    "url": "https://hitt.wd503.myworkdayjobs.com/en-US/hitt/job/Falls-Church-VA/Robotics-Software-Engineer---Construction_JR102983",
+    "bucket": "yes",
+    "first_seen_utc": "2026-11-28T20:39:12.843997+00:00",
+    "emailed_utc": "2026-11-28T20:39:12.843997+00:00"
+  },
+  {
+    "job_id": "workday:hitt:hitt:req:JR103016",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Hitt",
+    "title": "Safety Project Engineer",
+    "location": "Santa Clara, CA",
+    "posted": "Posted 29 Days Ago",
+    "url": "https://hitt.wd503.myworkdayjobs.com/en-US/hitt/job/Santa-Clara-CA/Safety-Project-Engineer_JR103016-1",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-11-28T20:39:12.843997+00:00",
+    "emailed_utc": "2026-11-28T20:39:12.843997+00:00"
+  },
+  {
+    "job_id": "workday:hitt:hitt:req:JR102967",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Hitt",
+    "title": "Commercial Construction Project Engineer- 2026",
+    "location": "Santa Clara, CA",
+    "posted": "Posted 30+ Days Ago",
+    "url": "https://hitt.wd503.myworkdayjobs.com/en-US/hitt/job/Santa-Clara-CA/Commercial-Construction-Project-Engineer--2026_JR102967",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-11-28T20:39:12.843997+00:00",
+    "emailed_utc": "2026-11-28T20:39:12.843997+00:00"
   }
 ]
