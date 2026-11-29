@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T17:50:37.467934+00:00",
+  "updated_utc": "2026-11-29T00:03:08.804247+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -4622,6 +4622,24 @@
       "first_seen_utc": "2026-11-28T08:29:27.614311+00:00",
       "last_seen_utc": "2026-11-28T08:29:27.614311+00:00",
       "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:automatticcareers": {
+      "first_seen_utc": "2026-11-29T00:02:19.782686+00:00",
+      "last_seen_utc": "2026-11-29T00:02:19.782686+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:carbonfuture": {
+      "first_seen_utc": "2026-11-29T00:02:22.717765+00:00",
+      "last_seen_utc": "2026-11-29T00:02:22.717765+00:00",
+      "platform": "greenhouse",
       "company": "",
       "board_url": "",
       "last_status": 404,
