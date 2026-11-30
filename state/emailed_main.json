@@ -56002,5 +56002,83 @@
     "bucket": "yes",
     "first_seen_utc": "2026-11-29T07:12:13.234946+00:00",
     "emailed_utc": "2026-11-29T07:12:13.234946+00:00"
+  },
+  {
+    "job_id": "amazon:00689712-3d7e-48e4-ab4a-752dd6bdd5b2",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, Frontier AI - Data Tranformation",
+    "location": "US, WA, Bellevue",
+    "posted": "November 30, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10616189/software-development-engineer-ii-frontier-ai-data-tranformation",
+    "bucket": "yes",
+    "first_seen_utc": "2026-11-30T08:02:04.600801+00:00",
+    "emailed_utc": "2026-11-30T08:02:04.600801+00:00"
+  },
+  {
+    "job_id": "amazon:bc2159f8-819c-4c5c-b265-a80ad163f5ba",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Full Stack Software Engineer, AWS Data Center Engineering",
+    "location": "US, WA, Seattle",
+    "posted": "November 26, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering",
+    "bucket": "yes",
+    "first_seen_utc": "2026-11-30T08:02:04.600801+00:00",
+    "emailed_utc": "2026-11-30T08:02:04.600801+00:00"
+  },
+  {
+    "job_id": "amazon:865fc82f-5625-474e-be65-c29d8536a0c9",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer, AWS Identity",
+    "location": "US, WA, Seattle",
+    "posted": "November 30, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity",
+    "bucket": "yes",
+    "first_seen_utc": "2026-11-30T08:02:04.600801+00:00",
+    "emailed_utc": "2026-11-30T08:02:04.600801+00:00"
+  },
+  {
+    "job_id": "nvidia:893399011559",
+    "pipeline": "main",
+    "platform": "nvidia",
+    "company": "NVIDIA",
+    "title": "Senior System Software Engineer, Vulkan Driver",
+    "location": "Santa Clara, CA, US",
+    "posted": "2026-11-29 00:00 UTC",
+    "url": "https://nvidia.eightfold.ai/careers/job/893399011559",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-11-30T08:02:04.600801+00:00",
+    "emailed_utc": "2026-11-30T08:02:04.600801+00:00"
+  },
+  {
+    "job_id": "amazon:8b6589d6-e419-4913-8f9e-8cb5168d4784",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Forward Deployment Engineering Manager, FDE",
+    "location": "US, WA, Seattle",
+    "posted": "November 25, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10613620/forward-deployment-engineering-manager-fde",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-11-30T08:02:04.600801+00:00",
+    "emailed_utc": "2026-11-30T08:02:04.600801+00:00"
+  },
+  {
+    "job_id": "amazon:3f371aed-a339-468b-9018-97d496c85d52",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Forward Deployed Engineering Manager, AWS Forward Deployed Engineering ",
+    "location": "US, NY, New York",
+    "posted": "November 25, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10609072/forward-deployed-engineering-manager-aws-forward-deployed-engineering",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-11-30T08:02:04.600801+00:00",
+    "emailed_utc": "2026-11-30T08:02:04.600801+00:00"
   }
 ]
