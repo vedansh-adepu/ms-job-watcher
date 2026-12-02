@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-01T06:08:11.726484+00:00",
+  "updated_utc": "2026-12-02T03:36:55.440445+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -4739,6 +4739,186 @@
       "first_seen_utc": "2026-12-01T06:08:03.402594+00:00",
       "last_seen_utc": "2026-12-01T06:08:03.402594+00:00",
       "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:xai": {
+      "first_seen_utc": "2026-12-02T03:35:36.397907+00:00",
+      "last_seen_utc": "2026-12-02T03:35:36.397907+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:abt": {
+      "first_seen_utc": "2026-12-02T03:35:37.087050+00:00",
+      "last_seen_utc": "2026-12-02T03:35:37.087050+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:channelape": {
+      "first_seen_utc": "2026-12-02T03:35:54.185763+00:00",
+      "last_seen_utc": "2026-12-02T03:35:54.185763+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:citcon": {
+      "first_seen_utc": "2026-12-02T03:35:55.828933+00:00",
+      "last_seen_utc": "2026-12-02T03:35:55.828933+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:crossing-minds": {
+      "first_seen_utc": "2026-12-02T03:36:03.631300+00:00",
+      "last_seen_utc": "2026-12-02T03:36:03.631300+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:finchloom": {
+      "first_seen_utc": "2026-12-02T03:36:14.968807+00:00",
+      "last_seen_utc": "2026-12-02T03:36:14.968807+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:floridadems": {
+      "first_seen_utc": "2026-12-02T03:36:16.029749+00:00",
+      "last_seen_utc": "2026-12-02T03:36:16.029749+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:getzuma": {
+      "first_seen_utc": "2026-12-02T03:36:17.425102+00:00",
+      "last_seen_utc": "2026-12-02T03:36:17.425102+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:gouspack": {
+      "first_seen_utc": "2026-12-02T03:36:18.888958+00:00",
+      "last_seen_utc": "2026-12-02T03:36:18.888958+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:groupthink": {
+      "first_seen_utc": "2026-12-02T03:36:19.324609+00:00",
+      "last_seen_utc": "2026-12-02T03:36:19.324609+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:harmony": {
+      "first_seen_utc": "2026-12-02T03:36:19.684315+00:00",
+      "last_seen_utc": "2026-12-02T03:36:19.684315+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:latch": {
+      "first_seen_utc": "2026-12-02T03:36:24.392182+00:00",
+      "last_seen_utc": "2026-12-02T03:36:24.392182+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:overmind": {
+      "first_seen_utc": "2026-12-02T03:36:30.309974+00:00",
+      "last_seen_utc": "2026-12-02T03:36:30.309974+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:payactiv": {
+      "first_seen_utc": "2026-12-02T03:36:30.801620+00:00",
+      "last_seen_utc": "2026-12-02T03:36:30.801620+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:patsnap": {
+      "first_seen_utc": "2026-12-02T03:36:30.819801+00:00",
+      "last_seen_utc": "2026-12-02T03:36:30.819801+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:quincus": {
+      "first_seen_utc": "2026-12-02T03:36:35.858820+00:00",
+      "last_seen_utc": "2026-12-02T03:36:35.858820+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:rupa": {
+      "first_seen_utc": "2026-12-02T03:36:40.025964+00:00",
+      "last_seen_utc": "2026-12-02T03:36:40.025964+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:shiru": {
+      "first_seen_utc": "2026-12-02T03:36:42.778680+00:00",
+      "last_seen_utc": "2026-12-02T03:36:42.778680+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:tonsser": {
+      "first_seen_utc": "2026-12-02T03:36:51.711464+00:00",
+      "last_seen_utc": "2026-12-02T03:36:51.711464+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:tripscout": {
+      "first_seen_utc": "2026-12-02T03:36:52.198475+00:00",
+      "last_seen_utc": "2026-12-02T03:36:52.198475+00:00",
+      "platform": "lever",
       "company": "",
       "board_url": "",
       "last_status": 404,
