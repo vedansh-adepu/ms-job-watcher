@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-02T03:36:55.440445+00:00",
+  "updated_utc": "2026-12-03T03:09:33.960274+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -4918,6 +4918,15 @@
     "lever:tripscout": {
       "first_seen_utc": "2026-12-02T03:36:52.198475+00:00",
       "last_seen_utc": "2026-12-02T03:36:52.198475+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:xage-security": {
+      "first_seen_utc": "2026-12-03T03:09:27.575137+00:00",
+      "last_seen_utc": "2026-12-03T03:09:27.575137+00:00",
       "platform": "lever",
       "company": "",
       "board_url": "",

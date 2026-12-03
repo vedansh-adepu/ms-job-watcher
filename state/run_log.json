@@ -1,28 +1,5 @@
 [
   {
-    "ts": "2026-09-01T23:35Z",
-    "mode": "boards",
-    "per_source": {
-      "greenhouse": {
-        "fetched": 14920,
-        "title_ok": 2127,
-        "loc_ok": 808,
-        "new": 21,
-        "emailed": 21,
-        "errors": 1
-      },
-      "lever": {
-        "fetched": 44856,
-        "title_ok": 5768,
-        "loc_ok": 1798,
-        "new": 29,
-        "emailed": 29
-      }
-    },
-    "duration_s": 70.8,
-    "cursor": 6000
-  },
-  {
     "ts": "2026-09-02T04:23Z",
     "mode": "main",
     "per_source": {
@@ -30436,5 +30413,21 @@
     },
     "duration_s": 28.4,
     "cursor": 200
+  },
+  {
+    "ts": "2026-12-03T03:09Z",
+    "mode": "boards",
+    "per_source": {
+      "lever": {
+        "fetched": 9838,
+        "title_ok": 713,
+        "loc_ok": 189,
+        "new": 5,
+        "emailed": 5,
+        "errors": 1
+      }
+    },
+    "duration_s": 22.9,
+    "cursor": 0
   }
 ]
