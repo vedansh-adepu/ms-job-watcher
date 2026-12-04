@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T09:40:12.430634+00:00",
+  "updated_utc": "2026-12-04T20:45:18.473881+00:00",
   "dead_details": {
     "greenhouse:auth0": {
       "first_seen_utc": "2026-02-16T03:03:47.356270+00:00",
@@ -8897,6 +8897,15 @@
       "first_seen_utc": "2026-11-26T16:48:33.448618+00:00",
       "last_seen_utc": "2026-11-26T16:48:33.448618+00:00",
       "platform": "ashby",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:udemy": {
+      "first_seen_utc": "2026-12-04T20:45:13.541655+00:00",
+      "last_seen_utc": "2026-12-04T20:45:13.541655+00:00",
+      "platform": "greenhouse",
       "company": "",
       "board_url": "",
       "last_status": 404,
