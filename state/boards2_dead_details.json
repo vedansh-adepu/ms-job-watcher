@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T15:23:10.401143+00:00",
+  "updated_utc": "2026-12-04T22:46:43.844558+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5018,6 +5018,60 @@
       "first_seen_utc": "2026-12-04T15:23:06.502805+00:00",
       "last_seen_utc": "2026-12-04T15:23:06.502805+00:00",
       "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:adtech": {
+      "first_seen_utc": "2026-12-04T22:44:52.517499+00:00",
+      "last_seen_utc": "2026-12-04T22:44:52.517499+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:balbix": {
+      "first_seen_utc": "2026-12-04T22:44:57.367449+00:00",
+      "last_seen_utc": "2026-12-04T22:44:57.367449+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:epm": {
+      "first_seen_utc": "2026-12-04T22:45:19.796210+00:00",
+      "last_seen_utc": "2026-12-04T22:45:19.796210+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:nordsec": {
+      "first_seen_utc": "2026-12-04T22:46:13.063164+00:00",
+      "last_seen_utc": "2026-12-04T22:46:13.063164+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:raptv": {
+      "first_seen_utc": "2026-12-04T22:46:25.428740+00:00",
+      "last_seen_utc": "2026-12-04T22:46:25.428740+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:surfshark": {
+      "first_seen_utc": "2026-12-04T22:46:36.675693+00:00",
+      "last_seen_utc": "2026-12-04T22:46:36.675693+00:00",
+      "platform": "lever",
       "company": "",
       "board_url": "",
       "last_status": 404,
