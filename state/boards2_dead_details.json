@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T04:50:08.346225+00:00",
+  "updated_utc": "2026-12-04T15:23:10.401143+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -4981,6 +4981,42 @@
     "greenhouse:getyourguide": {
       "first_seen_utc": "2026-12-04T04:50:03.921720+00:00",
       "last_seen_utc": "2026-12-04T04:50:03.921720+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:marqvision": {
+      "first_seen_utc": "2026-12-04T15:22:10.772717+00:00",
+      "last_seen_utc": "2026-12-04T15:22:10.772717+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:ozow": {
+      "first_seen_utc": "2026-12-04T15:22:15.480098+00:00",
+      "last_seen_utc": "2026-12-04T15:22:15.480098+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:safetyworxs": {
+      "first_seen_utc": "2026-12-04T15:23:02.295187+00:00",
+      "last_seen_utc": "2026-12-04T15:23:02.295187+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:theoriamedical": {
+      "first_seen_utc": "2026-12-04T15:23:06.502805+00:00",
+      "last_seen_utc": "2026-12-04T15:23:06.502805+00:00",
       "platform": "greenhouse",
       "company": "",
       "board_url": "",
