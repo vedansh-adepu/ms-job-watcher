@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-03T03:09:33.960274+00:00",
+  "updated_utc": "2026-12-04T04:50:08.346225+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -4928,6 +4928,60 @@
       "first_seen_utc": "2026-12-03T03:09:27.575137+00:00",
       "last_seen_utc": "2026-12-03T03:09:27.575137+00:00",
       "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:alma31": {
+      "first_seen_utc": "2026-12-04T04:49:53.676326+00:00",
+      "last_seen_utc": "2026-12-04T04:49:53.676326+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:apolloio": {
+      "first_seen_utc": "2026-12-04T04:49:54.037191+00:00",
+      "last_seen_utc": "2026-12-04T04:49:54.037191+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:chromamedicine": {
+      "first_seen_utc": "2026-12-04T04:49:57.217084+00:00",
+      "last_seen_utc": "2026-12-04T04:49:57.217084+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:comet": {
+      "first_seen_utc": "2026-12-04T04:49:57.694674+00:00",
+      "last_seen_utc": "2026-12-04T04:49:57.694674+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:delasportbulgaria": {
+      "first_seen_utc": "2026-12-04T04:50:01.246793+00:00",
+      "last_seen_utc": "2026-12-04T04:50:01.246793+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:getyourguide": {
+      "first_seen_utc": "2026-12-04T04:50:03.921720+00:00",
+      "last_seen_utc": "2026-12-04T04:50:03.921720+00:00",
+      "platform": "greenhouse",
       "company": "",
       "board_url": "",
       "last_status": 404,
