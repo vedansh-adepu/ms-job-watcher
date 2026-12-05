@@ -58368,5 +58368,31 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-05T02:54:00.494287+00:00",
     "emailed_utc": "2026-12-05T02:54:00.494287+00:00"
+  },
+  {
+    "job_id": "amazon:2e9a6d68-e38c-4c4b-94cd-d214c8d54975",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, Efficiency & Performance, Alloy, Region Flex Efficiency",
+    "location": "US, CA, Sunnyvale",
+    "posted": "December  5, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10621617/software-development-engineer-ii-efficiency-performance-alloy-region-flex-efficiency",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-05T11:48:14.803720+00:00",
+    "emailed_utc": "2026-12-05T11:48:14.803720+00:00"
+  },
+  {
+    "job_id": "amazon:079f0181-5f06-415c-8932-6fdde7aa80a1",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Sr. Software Development Engineer, Amazon Leo Government, ALG Software",
+    "location": "US, WA, Redmond",
+    "posted": "December  5, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10621603/sr-software-development-engineer-amazon-leo-government-alg-software",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-05T11:48:14.803720+00:00",
+    "emailed_utc": "2026-12-05T11:48:14.803720+00:00"
   }
 ]
