@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05T08:28:19.335193+00:00",
+  "updated_utc": "2026-12-05T18:27:08.387104+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5072,6 +5072,24 @@
       "first_seen_utc": "2026-12-04T22:46:36.675693+00:00",
       "last_seen_utc": "2026-12-04T22:46:36.675693+00:00",
       "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:abnormalsecurity": {
+      "first_seen_utc": "2026-12-05T18:26:16.060604+00:00",
+      "last_seen_utc": "2026-12-05T18:26:16.060604+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:auctane": {
+      "first_seen_utc": "2026-12-05T18:26:17.841675+00:00",
+      "last_seen_utc": "2026-12-05T18:26:17.841675+00:00",
+      "platform": "greenhouse",
       "company": "",
       "board_url": "",
       "last_status": 404,
