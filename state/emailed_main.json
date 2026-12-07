@@ -58485,5 +58485,70 @@
     "bucket": "yes",
     "first_seen_utc": "2026-12-07T02:29:26.984771+00:00",
     "emailed_utc": "2026-12-07T02:29:26.984771+00:00"
+  },
+  {
+    "job_id": "amazon:0f40ff7b-1893-48af-b5eb-ff795b82c3dc",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer, AWS Analytics Engineering",
+    "location": "US, WA, Seattle",
+    "posted": "December  7, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10620626/software-development-engineer-aws-analytics-engineering",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-07T13:07:01.350583+00:00",
+    "emailed_utc": "2026-12-07T13:07:01.350583+00:00"
+  },
+  {
+    "job_id": "amazon:4d519903-9a7b-4cb9-9c1d-3bb4640342a2",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Manager, AWS Analytics Engineering",
+    "location": "US, WA, Seattle",
+    "posted": "December  7, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10620628/software-development-manager-aws-analytics-engineering",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-07T13:07:01.350583+00:00",
+    "emailed_utc": "2026-12-07T13:07:01.350583+00:00"
+  },
+  {
+    "job_id": "amazon:8650e48c-609b-40a3-a062-ee685a27c6e6",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Manager, Software Defined Network Control Plane ",
+    "location": "US, WA, Redmond",
+    "posted": "December  7, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10619654/software-development-manager-software-defined-network-control-plane",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-07T13:07:01.350583+00:00",
+    "emailed_utc": "2026-12-07T13:07:01.350583+00:00"
+  },
+  {
+    "job_id": "amazon:46c260f8-4e46-4559-94e7-b642dbc3ff3b",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Manager, Seller Fulfillment Services",
+    "location": "US, WA, Bellevue",
+    "posted": "December  7, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10621704/software-development-manager-seller-fulfillment-services",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-07T13:07:01.350583+00:00",
+    "emailed_utc": "2026-12-07T13:07:01.350583+00:00"
+  },
+  {
+    "job_id": "amazon:f78015a4-c563-42ec-a7dc-d6f1001785be",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Senior Software Development Engineer, AWS Analytics Engineering",
+    "location": "US, WA, Seattle",
+    "posted": "December  7, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10620625/senior-software-development-engineer-aws-analytics-engineering",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-07T13:07:01.350583+00:00",
+    "emailed_utc": "2026-12-07T13:07:01.350583+00:00"
   }
 ]

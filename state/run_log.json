@@ -1,48 +1,5 @@
 [
   {
-    "ts": "2026-09-04T23:03Z",
-    "mode": "boards",
-    "per_source": {
-      "greenhouse": {
-        "fetched": 1777,
-        "title_ok": 555,
-        "loc_ok": 338,
-        "new": 5,
-        "emailed": 5
-      },
-      "lever": {
-        "fetched": 600,
-        "title_ok": 259,
-        "loc_ok": 196,
-        "new": 4,
-        "emailed": 4
-      },
-      "smartrecruiters": {
-        "fetched": 169,
-        "title_ok": 36,
-        "loc_ok": 32,
-        "new": 2,
-        "emailed": 2
-      },
-      "ashby": {
-        "fetched": 5050,
-        "title_ok": 1748,
-        "loc_ok": 417,
-        "new": 15,
-        "emailed": 15
-      },
-      "workday": {
-        "fetched": 2500,
-        "title_ok": 668,
-        "loc_ok": 239,
-        "new": 1,
-        "emailed": 21
-      }
-    },
-    "duration_s": 65.0,
-    "cursor": 1000
-  },
-  {
     "ts": "2026-09-04T23:21Z",
     "mode": "boards",
     "per_source": {
@@ -30247,5 +30204,56 @@
     },
     "duration_s": 21.7,
     "cursor": 160
+  },
+  {
+    "ts": "2026-12-07T13:07Z",
+    "mode": "main",
+    "per_source": {
+      "microsoft": {
+        "fetched": 0,
+        "title_ok": 0,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0,
+        "error": "Microsoft fetch: HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=United+States%2C+Multiple+Locations%2C+Multiple+Locations&start=0&sort_by=timestamp&filter_include_remote=1&filter_seniority=Entry&filter_seniority=Mid-Level"
+      },
+      "amazon": {
+        "fetched": 300,
+        "title_ok": 275,
+        "loc_ok": 275,
+        "new": 5,
+        "emailed": 5
+      },
+      "nvidia": {
+        "fetched": 20,
+        "title_ok": 18,
+        "loc_ok": 18,
+        "new": 0,
+        "emailed": 0
+      },
+      "goldman_sachs": {
+        "fetched": 0,
+        "title_ok": 0,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0
+      },
+      "ibm": {
+        "fetched": 11,
+        "title_ok": 7,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0
+      },
+      "oracle": {
+        "fetched": 1,
+        "title_ok": 0,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0
+      }
+    },
+    "duration_s": 11.3,
+    "cursor": null
   }
 ]
