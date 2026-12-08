@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08T11:18:46.039562+00:00",
+  "updated_utc": "2026-12-08T23:49:07.102532+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5125,6 +5125,51 @@
     "greenhouse:rhythmsoftwareinc": {
       "first_seen_utc": "2026-12-07T08:59:01.295014+00:00",
       "last_seen_utc": "2026-12-07T08:59:01.295014+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:cribl": {
+      "first_seen_utc": "2026-12-08T23:48:06.846140+00:00",
+      "last_seen_utc": "2026-12-08T23:48:06.846140+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:ernestpackagingsolutions": {
+      "first_seen_utc": "2026-12-08T23:49:00.865868+00:00",
+      "last_seen_utc": "2026-12-08T23:49:00.865868+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:etchedai": {
+      "first_seen_utc": "2026-12-08T23:49:00.903734+00:00",
+      "last_seen_utc": "2026-12-08T23:49:00.903734+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:exadelinc": {
+      "first_seen_utc": "2026-12-08T23:49:01.121998+00:00",
+      "last_seen_utc": "2026-12-08T23:49:01.121998+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:externaljobboards": {
+      "first_seen_utc": "2026-12-08T23:49:01.185440+00:00",
+      "last_seen_utc": "2026-12-08T23:49:01.185440+00:00",
       "platform": "greenhouse",
       "company": "",
       "board_url": "",
