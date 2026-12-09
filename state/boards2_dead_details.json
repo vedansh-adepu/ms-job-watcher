@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08T23:49:07.102532+00:00",
+  "updated_utc": "2026-12-09T12:01:35.105873+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5170,6 +5170,33 @@
     "greenhouse:externaljobboards": {
       "first_seen_utc": "2026-12-08T23:49:01.185440+00:00",
       "last_seen_utc": "2026-12-08T23:49:01.185440+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:innovecs": {
+      "first_seen_utc": "2026-12-09T12:00:21.573860+00:00",
+      "last_seen_utc": "2026-12-09T12:00:21.573860+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:janestreetevents": {
+      "first_seen_utc": "2026-12-09T12:00:22.294086+00:00",
+      "last_seen_utc": "2026-12-09T12:00:22.294086+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:safariai": {
+      "first_seen_utc": "2026-12-09T12:01:02.968758+00:00",
+      "last_seen_utc": "2026-12-09T12:01:02.968758+00:00",
       "platform": "greenhouse",
       "company": "",
       "board_url": "",
