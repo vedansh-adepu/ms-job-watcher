@@ -212665,5 +212665,44 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-10T03:41:59.556214+00:00",
     "emailed_utc": "2026-12-10T03:41:59.556214+00:00"
+  },
+  {
+    "job_id": "lever:wellfit:3ec39b05-8593-4e16-9432-70e4b36c6484",
+    "pipeline": "boards2",
+    "platform": "lever",
+    "company": "wellfit",
+    "title": "Full-Stack Software Engineer II, Plans",
+    "location": "Irving, TX",
+    "posted": "2026-12-08 18:48 UTC",
+    "url": "https://jobs.lever.co/wellfit/3ec39b05-8593-4e16-9432-70e4b36c6484",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-10T18:57:35.723963+00:00",
+    "emailed_utc": "2026-12-10T18:57:35.723963+00:00"
+  },
+  {
+    "job_id": "lever:woodardcurran:24e2adab-81ed-4fa2-8879-727aa55111e6",
+    "pipeline": "boards2",
+    "platform": "lever",
+    "company": "woodardcurran",
+    "title": "Mechanical HVACP Engineer (Entry to Junior Level)",
+    "location": "Portland, ME",
+    "posted": "2026-12-08 18:07 UTC",
+    "url": "https://jobs.lever.co/woodardcurran/24e2adab-81ed-4fa2-8879-727aa55111e6",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-10T18:57:35.723963+00:00",
+    "emailed_utc": "2026-12-10T18:57:35.723963+00:00"
+  },
+  {
+    "job_id": "lever:xcimer:5e8d1307-6a4a-42cb-a94d-3171f3a19da8",
+    "pipeline": "boards2",
+    "platform": "lever",
+    "company": "xcimer",
+    "title": "Senior Mechanical Engineer, Opto-Mechanics Technical Lead",
+    "location": "Denver, CO",
+    "posted": "2026-12-08 03:43 UTC",
+    "url": "https://jobs.lever.co/xcimer/5e8d1307-6a4a-42cb-a94d-3171f3a19da8",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-10T18:57:35.723963+00:00",
+    "emailed_utc": "2026-12-10T18:57:35.723963+00:00"
   }
 ]
