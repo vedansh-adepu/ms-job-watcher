@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T18:57:35.868121+00:00",
+  "updated_utc": "2026-12-11T11:11:10.626869+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5225,6 +5225,96 @@
       "first_seen_utc": "2026-12-10T03:41:24.268614+00:00",
       "last_seen_utc": "2026-12-10T03:41:24.268614+00:00",
       "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:abc": {
+      "first_seen_utc": "2026-12-11T11:10:43.464790+00:00",
+      "last_seen_utc": "2026-12-11T11:10:43.464790+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:baubap": {
+      "first_seen_utc": "2026-12-11T11:10:48.034701+00:00",
+      "last_seen_utc": "2026-12-11T11:10:48.034701+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:cloudchamberen": {
+      "first_seen_utc": "2026-12-11T11:10:52.513777+00:00",
+      "last_seen_utc": "2026-12-11T11:10:52.513777+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:cloudchamberfr": {
+      "first_seen_utc": "2026-12-11T11:10:52.517363+00:00",
+      "last_seen_utc": "2026-12-11T11:10:52.517363+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:drivewealth": {
+      "first_seen_utc": "2026-12-11T11:11:01.442571+00:00",
+      "last_seen_utc": "2026-12-11T11:11:01.442571+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:eclipsyssolutions": {
+      "first_seen_utc": "2026-12-11T11:11:01.777927+00:00",
+      "last_seen_utc": "2026-12-11T11:11:01.777927+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:goodwin": {
+      "first_seen_utc": "2026-12-11T11:11:05.708543+00:00",
+      "last_seen_utc": "2026-12-11T11:11:05.708543+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:headspacesourcing": {
+      "first_seen_utc": "2026-12-11T11:11:06.597912+00:00",
+      "last_seen_utc": "2026-12-11T11:11:06.597912+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:headspaceproviders": {
+      "first_seen_utc": "2026-12-11T11:11:06.639309+00:00",
+      "last_seen_utc": "2026-12-11T11:11:06.639309+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:hs": {
+      "first_seen_utc": "2026-12-11T11:11:07.356798+00:00",
+      "last_seen_utc": "2026-12-11T11:11:07.356798+00:00",
+      "platform": "greenhouse",
       "company": "",
       "board_url": "",
       "last_status": 404,
