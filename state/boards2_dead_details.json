@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12T06:11:07.069238+00:00",
+  "updated_utc": "2026-12-12T22:46:20.447426+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5324,6 +5324,42 @@
       "first_seen_utc": "2026-12-12T06:10:01.576563+00:00",
       "last_seen_utc": "2026-12-12T06:10:01.576563+00:00",
       "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:3pillarglobal": {
+      "first_seen_utc": "2026-12-12T22:45:14.332011+00:00",
+      "last_seen_utc": "2026-12-12T22:45:14.332011+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:gravie": {
+      "first_seen_utc": "2026-12-12T22:45:48.634705+00:00",
+      "last_seen_utc": "2026-12-12T22:45:48.634705+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:revhealth": {
+      "first_seen_utc": "2026-12-12T22:46:04.400644+00:00",
+      "last_seen_utc": "2026-12-12T22:46:04.400644+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:safetyculture-2": {
+      "first_seen_utc": "2026-12-12T22:46:06.045347+00:00",
+      "last_seen_utc": "2026-12-12T22:46:06.045347+00:00",
+      "platform": "lever",
       "company": "",
       "board_url": "",
       "last_status": 404,
