@@ -60539,5 +60539,70 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-11T23:18:49.488850+00:00",
     "emailed_utc": "2026-12-11T23:18:49.488850+00:00"
+  },
+  {
+    "job_id": "amazon:0359806b-34bf-4b57-b30c-b19244b0bf20",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference",
+    "location": "US, CA, Cupertino",
+    "posted": "December 12, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-12T14:43:02.603029+00:00",
+    "emailed_utc": "2026-12-12T14:43:02.603029+00:00"
+  },
+  {
+    "job_id": "nvidia:893399249359",
+    "pipeline": "main",
+    "platform": "nvidia",
+    "company": "NVIDIA",
+    "title": "Senior Cloud Software Engineer, Developer Tools",
+    "location": "Santa Clara, CA, US",
+    "posted": "2026-12-11 00:00 UTC",
+    "url": "https://nvidia.eightfold.ai/careers/job/893399249359",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-12T14:43:02.603029+00:00",
+    "emailed_utc": "2026-12-12T14:43:02.603029+00:00"
+  },
+  {
+    "job_id": "amazon:5d91bcaf-b36d-457d-8cbb-a46efebd743d",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Sr Forward Deployed Engineer, Forward Deployment Engineering",
+    "location": "US, CA, East Palo Alto",
+    "posted": "December 11, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10627390/sr-forward-deployed-engineer-forward-deployment-engineering",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-12T14:43:02.603029+00:00",
+    "emailed_utc": "2026-12-12T14:43:02.603029+00:00"
+  },
+  {
+    "job_id": "amazon:c07a476f-c52f-4329-8485-7ba1acfd8e82",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Senior Manager, Software Development , One Material Handling System (OMHS)",
+    "location": "US, WA, Bellevue",
+    "posted": "November 24, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10612315/senior-manager-software-development-one-material-handling-system-omhs",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-12T14:43:02.603029+00:00",
+    "emailed_utc": "2026-12-12T14:43:02.603029+00:00"
+  },
+  {
+    "job_id": "amazon:12cad5fe-a373-412f-b9ae-4253530e12e9",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Senior Applied Scientist, Sandstone",
+    "location": "US, CA, San Diego",
+    "posted": "December 12, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10627452/senior-applied-scientist-sandstone",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-12T14:43:02.603029+00:00",
+    "emailed_utc": "2026-12-12T14:43:02.603029+00:00"
   }
 ]
