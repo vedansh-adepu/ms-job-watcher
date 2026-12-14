@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T13:54:41.399934+00:00",
+  "updated_utc": "2026-12-14T05:56:10.533134+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5360,6 +5360,33 @@
       "first_seen_utc": "2026-12-12T22:46:06.045347+00:00",
       "last_seen_utc": "2026-12-12T22:46:06.045347+00:00",
       "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:extenteam": {
+      "first_seen_utc": "2026-12-14T05:56:02.644188+00:00",
+      "last_seen_utc": "2026-12-14T05:56:02.644188+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:forcetherapeutics": {
+      "first_seen_utc": "2026-12-14T05:56:03.899821+00:00",
+      "last_seen_utc": "2026-12-14T05:56:03.899821+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:gillig": {
+      "first_seen_utc": "2026-12-14T05:56:04.896848+00:00",
+      "last_seen_utc": "2026-12-14T05:56:04.896848+00:00",
+      "platform": "greenhouse",
       "company": "",
       "board_url": "",
       "last_status": 404,
