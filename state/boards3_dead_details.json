@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-15T23:55:40.873359+00:00",
+  "updated_utc": "2026-12-16T11:59:03.397757+00:00",
   "dead_details": {
     "workday:dowjones:sky_news_australia_careers": {
       "first_seen_utc": "2026-07-27T11:01:10.704279+00:00",
@@ -22,6 +22,15 @@
     "workday:gapinc:gapconfidential": {
       "first_seen_utc": "2026-09-25T12:23:11.781950+00:00",
       "last_seen_utc": "2026-09-25T12:23:11.781950+00:00",
+      "platform": "workday",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (Workday API not found)"
+    },
+    "workday:athene:apollononpubliccareersite": {
+      "first_seen_utc": "2026-12-16T11:58:44.241593+00:00",
+      "last_seen_utc": "2026-12-16T11:58:44.241593+00:00",
       "platform": "workday",
       "company": "",
       "board_url": "",
