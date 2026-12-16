@@ -1,34 +1,5 @@
 [
   {
-    "ts": "2026-09-08T21:07Z",
-    "mode": "boards",
-    "per_source": {
-      "ashby": {
-        "fetched": 1940,
-        "title_ok": 652,
-        "loc_ok": 209,
-        "new": 1,
-        "emailed": 1
-      },
-      "greenhouse": {
-        "fetched": 4373,
-        "title_ok": 1134,
-        "loc_ok": 696,
-        "new": 7,
-        "emailed": 7
-      },
-      "lever": {
-        "fetched": 1485,
-        "title_ok": 731,
-        "loc_ok": 243,
-        "new": 5,
-        "emailed": 5
-      }
-    },
-    "duration_s": 7.0,
-    "cursor": 0
-  },
-  {
     "ts": "2026-09-08T21:27Z",
     "mode": "boards",
     "per_source": {
@@ -30134,5 +30105,42 @@
     },
     "duration_s": 10.6,
     "cursor": null
+  },
+  {
+    "ts": "2026-12-16T17:07Z",
+    "mode": "boards",
+    "per_source": {
+      "greenhouse": {
+        "fetched": 4106,
+        "title_ok": 1084,
+        "loc_ok": 463,
+        "new": 13,
+        "emailed": 13
+      },
+      "lever": {
+        "fetched": 645,
+        "title_ok": 146,
+        "loc_ok": 98,
+        "new": 0,
+        "emailed": 0
+      },
+      "ashby": {
+        "fetched": 1,
+        "title_ok": 1,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0
+      },
+      "workday": {
+        "fetched": 0,
+        "title_ok": 0,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0,
+        "errors": 20
+      }
+    },
+    "duration_s": 18.4,
+    "cursor": 400
   }
 ]
