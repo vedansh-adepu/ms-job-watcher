@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16T21:27:05.847301+00:00",
+  "updated_utc": "2026-12-17T01:59:09.259607+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5431,6 +5431,51 @@
     "greenhouse:dnascript": {
       "first_seen_utc": "2026-12-16T21:26:03.317128+00:00",
       "last_seen_utc": "2026-12-16T21:26:03.317128+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:layerzerolabs": {
+      "first_seen_utc": "2026-12-17T01:57:01.826062+00:00",
+      "last_seen_utc": "2026-12-17T01:57:01.826062+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:manychat": {
+      "first_seen_utc": "2026-12-17T01:57:03.593769+00:00",
+      "last_seen_utc": "2026-12-17T01:57:03.593769+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:manychat-featured": {
+      "first_seen_utc": "2026-12-17T01:57:03.639666+00:00",
+      "last_seen_utc": "2026-12-17T01:57:03.639666+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:ocrolusinc": {
+      "first_seen_utc": "2026-12-17T01:58:00.784192+00:00",
+      "last_seen_utc": "2026-12-17T01:58:00.784192+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:qgenda": {
+      "first_seen_utc": "2026-12-17T01:58:04.231954+00:00",
+      "last_seen_utc": "2026-12-17T01:58:04.231954+00:00",
       "platform": "greenhouse",
       "company": "",
       "board_url": "",
