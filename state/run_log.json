@@ -1,55 +1,5 @@
 [
   {
-    "ts": "2026-09-10T11:11Z",
-    "mode": "main",
-    "per_source": {
-      "microsoft": {
-        "fetched": 219,
-        "title_ok": 115,
-        "loc_ok": 115,
-        "new": 1,
-        "emailed": 1
-      },
-      "amazon": {
-        "fetched": 150,
-        "title_ok": 146,
-        "loc_ok": 146,
-        "new": 2,
-        "emailed": 2
-      },
-      "nvidia": {
-        "fetched": 20,
-        "title_ok": 20,
-        "loc_ok": 20,
-        "new": 0,
-        "emailed": 0
-      },
-      "goldman_sachs": {
-        "fetched": 0,
-        "title_ok": 0,
-        "loc_ok": 0,
-        "new": 0,
-        "emailed": 0
-      },
-      "ibm": {
-        "fetched": 43,
-        "title_ok": 34,
-        "loc_ok": 17,
-        "new": 3,
-        "emailed": 3
-      },
-      "oracle": {
-        "fetched": 0,
-        "title_ok": 0,
-        "loc_ok": 0,
-        "new": 0,
-        "emailed": 0
-      }
-    },
-    "duration_s": 15.1,
-    "cursor": null
-  },
-  {
     "ts": "2026-09-10T11:17Z",
     "mode": "boards",
     "per_source": {
@@ -30053,5 +30003,42 @@
     },
     "duration_s": 28.6,
     "cursor": 580
+  },
+  {
+    "ts": "2026-12-18T17:42Z",
+    "mode": "boards",
+    "per_source": {
+      "greenhouse": {
+        "fetched": 4957,
+        "title_ok": 1445,
+        "loc_ok": 606,
+        "new": 13,
+        "emailed": 13
+      },
+      "lever": {
+        "fetched": 930,
+        "title_ok": 230,
+        "loc_ok": 114,
+        "new": 1,
+        "emailed": 1
+      },
+      "smartrecruiters": {
+        "fetched": 791,
+        "title_ok": 311,
+        "loc_ok": 175,
+        "new": 1,
+        "emailed": 1
+      },
+      "workday": {
+        "fetched": 0,
+        "title_ok": 0,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0,
+        "errors": 14
+      }
+    },
+    "duration_s": 23.8,
+    "cursor": 600
   }
 ]
