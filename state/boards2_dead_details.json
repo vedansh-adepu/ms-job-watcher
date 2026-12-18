@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T22:33:04.159261+00:00",
+  "updated_utc": "2026-12-18T05:58:05.025149+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5494,6 +5494,33 @@
     "greenhouse:girleffect": {
       "first_seen_utc": "2026-12-17T22:32:05.161336+00:00",
       "last_seen_utc": "2026-12-17T22:32:05.161336+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:remotewoman": {
+      "first_seen_utc": "2026-12-18T05:57:03.967291+00:00",
+      "last_seen_utc": "2026-12-18T05:57:03.967291+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:speechmatics": {
+      "first_seen_utc": "2026-12-18T05:58:00.818826+00:00",
+      "last_seen_utc": "2026-12-18T05:58:00.818826+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:technology": {
+      "first_seen_utc": "2026-12-18T05:58:02.030814+00:00",
+      "last_seen_utc": "2026-12-18T05:58:02.030814+00:00",
       "platform": "greenhouse",
       "company": "",
       "board_url": "",
