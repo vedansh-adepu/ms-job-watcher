@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T09:41:29.892332+00:00",
+  "updated_utc": "2026-12-19T15:14:20.393362+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5584,6 +5584,33 @@
     "greenhouse:hotmartcareersesp": {
       "first_seen_utc": "2026-12-19T09:41:05.700397+00:00",
       "last_seen_utc": "2026-12-19T09:41:05.700397+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:lanesplanes": {
+      "first_seen_utc": "2026-12-19T15:12:21.486671+00:00",
+      "last_seen_utc": "2026-12-19T15:12:21.486671+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:saltbox": {
+      "first_seen_utc": "2026-12-19T15:14:00.454919+00:00",
+      "last_seen_utc": "2026-12-19T15:14:00.454919+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:teachablecareers": {
+      "first_seen_utc": "2026-12-19T15:14:03.969126+00:00",
+      "last_seen_utc": "2026-12-19T15:14:03.969126+00:00",
       "platform": "greenhouse",
       "company": "",
       "board_url": "",
