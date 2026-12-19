@@ -222285,5 +222285,31 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-18T13:26:48.139008+00:00",
     "emailed_utc": "2026-12-18T13:26:48.139008+00:00"
+  },
+  {
+    "job_id": "lever:uft:37931838-41f0-464f-96e8-89b49990dc39",
+    "pipeline": "boards2",
+    "platform": "lever",
+    "company": "uft",
+    "title": "Application Engineer",
+    "location": "Hickory, NC",
+    "posted": "2026-12-17 21:48 UTC",
+    "url": "https://jobs.lever.co/uft/37931838-41f0-464f-96e8-89b49990dc39",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-19T00:56:31.025415+00:00",
+    "emailed_utc": "2026-12-19T00:56:31.025415+00:00"
+  },
+  {
+    "job_id": "lever:xcimer:a716139d-341f-438c-9768-86c8a4f35a3a",
+    "pipeline": "boards2",
+    "platform": "lever",
+    "company": "xcimer",
+    "title": "Supply Chain Engineer, Optics",
+    "location": "Denver, CO",
+    "posted": "2026-12-17 02:16 UTC",
+    "url": "https://jobs.lever.co/xcimer/a716139d-341f-438c-9768-86c8a4f35a3a",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-19T00:56:31.025415+00:00",
+    "emailed_utc": "2026-12-19T00:56:31.025415+00:00"
   }
 ]
