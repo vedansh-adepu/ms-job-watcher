@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T00:56:31.182114+00:00",
+  "updated_utc": "2026-12-19T09:41:29.892332+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5521,6 +5521,69 @@
     "greenhouse:technology": {
       "first_seen_utc": "2026-12-18T05:58:02.030814+00:00",
       "last_seen_utc": "2026-12-18T05:58:02.030814+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:armissecurity": {
+      "first_seen_utc": "2026-12-19T09:39:36.717926+00:00",
+      "last_seen_utc": "2026-12-19T09:39:36.717926+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:casestatus": {
+      "first_seen_utc": "2026-12-19T09:40:02.429227+00:00",
+      "last_seen_utc": "2026-12-19T09:40:02.429227+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:daylight": {
+      "first_seen_utc": "2026-12-19T09:40:06.212153+00:00",
+      "last_seen_utc": "2026-12-19T09:40:06.212153+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:espresa": {
+      "first_seen_utc": "2026-12-19T09:41:00.712136+00:00",
+      "last_seen_utc": "2026-12-19T09:41:00.712136+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:hotmartcareersen": {
+      "first_seen_utc": "2026-12-19T09:41:05.675292+00:00",
+      "last_seen_utc": "2026-12-19T09:41:05.675292+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:hotmartcareersbr": {
+      "first_seen_utc": "2026-12-19T09:41:05.676297+00:00",
+      "last_seen_utc": "2026-12-19T09:41:05.676297+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:hotmartcareersesp": {
+      "first_seen_utc": "2026-12-19T09:41:05.700397+00:00",
+      "last_seen_utc": "2026-12-19T09:41:05.700397+00:00",
       "platform": "greenhouse",
       "company": "",
       "board_url": "",
