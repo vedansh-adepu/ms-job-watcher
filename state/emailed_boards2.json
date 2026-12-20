@@ -223793,5 +223793,31 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-19T19:20:41.862022+00:00",
     "emailed_utc": "2026-12-19T19:20:41.862022+00:00"
+  },
+  {
+    "job_id": "greenhouse:recordedfuture:8966230002",
+    "pipeline": "boards2",
+    "platform": "greenhouse",
+    "company": "recordedfuture",
+    "title": "Staff Software Engineer (Attack Surface Intelligence)",
+    "location": "Boston, MA",
+    "posted": "2026-12-18T12:40:51-05:00",
+    "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8966230002",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-20T12:56:11.957356+00:00",
+    "emailed_utc": "2026-12-20T12:56:11.957356+00:00"
+  },
+  {
+    "job_id": "greenhouse:recordedfuture:8966232002",
+    "pipeline": "boards2",
+    "platform": "greenhouse",
+    "company": "recordedfuture",
+    "title": "Staff Software Engineer (Systems & Architecture)",
+    "location": "Boston, MA",
+    "posted": "2026-12-18T12:42:12-05:00",
+    "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8966232002",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-20T12:56:11.957356+00:00",
+    "emailed_utc": "2026-12-20T12:56:11.957356+00:00"
   }
 ]
