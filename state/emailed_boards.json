@@ -487576,5 +487576,57 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-20T04:55:41.287137+00:00",
     "emailed_utc": "2026-12-20T04:55:41.287137+00:00"
+  },
+  {
+    "job_id": "greenhouse:anthropic:5515771008",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Anthropic",
+    "title": "Finance Systems Integration Engineer",
+    "location": "San Francisco, CA",
+    "posted": "2026-12-19T16:47:23-05:00",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-20T21:32:15.103989+00:00",
+    "emailed_utc": "2026-12-20T21:32:15.103989+00:00"
+  },
+  {
+    "job_id": "greenhouse:andurilindustries:5329973007",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "andurilindustries",
+    "title": "Manufacturing Engineer",
+    "location": "Waltham, Massachusetts, United States",
+    "posted": "2026-12-19T16:09:48-05:00",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329973007?gh_jid=5329973007",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-20T21:32:15.103989+00:00",
+    "emailed_utc": "2026-12-20T21:32:15.103989+00:00"
+  },
+  {
+    "job_id": "greenhouse:andurilindustries:5332355007",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "andurilindustries",
+    "title": "Senior Manufacturing Engineer, Electrical Systems ",
+    "location": "Waltham, Massachusetts, United States",
+    "posted": "2026-12-19T16:15:20-05:00",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5332355007?gh_jid=5332355007",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-20T21:32:15.103989+00:00",
+    "emailed_utc": "2026-12-20T21:32:15.103989+00:00"
+  },
+  {
+    "job_id": "greenhouse:andurilindustries:5332352007",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "andurilindustries",
+    "title": "Senior Manufacturing Engineer, Electro-Mechanical ",
+    "location": "Waltham, Massachusetts, United States",
+    "posted": "2026-12-19T16:13:11-05:00",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5332352007?gh_jid=5332352007",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-20T21:32:15.103989+00:00",
+    "emailed_utc": "2026-12-20T21:32:15.103989+00:00"
   }
 ]
