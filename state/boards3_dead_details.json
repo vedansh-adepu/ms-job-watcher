@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T19:23:52.722539+00:00",
+  "updated_utc": "2026-12-20T00:12:11.603652+00:00",
   "dead_details": {
     "workday:dowjones:sky_news_australia_careers": {
       "first_seen_utc": "2026-07-27T11:01:10.704279+00:00",
@@ -31,6 +31,24 @@
     "workday:athene:apollononpubliccareersite": {
       "first_seen_utc": "2026-12-16T11:58:44.241593+00:00",
       "last_seen_utc": "2026-12-16T11:58:44.241593+00:00",
+      "platform": "workday",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (Workday API not found)"
+    },
+    "workday:brinks:sitio_panama": {
+      "first_seen_utc": "2026-12-20T00:12:00.258721+00:00",
+      "last_seen_utc": "2026-12-20T00:12:00.258721+00:00",
+      "platform": "workday",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (Workday API not found)"
+    },
+    "workday:brinks:carreiras_brinks": {
+      "first_seen_utc": "2026-12-20T00:12:00.544097+00:00",
+      "last_seen_utc": "2026-12-20T00:12:00.544097+00:00",
       "platform": "workday",
       "company": "",
       "board_url": "",
