@@ -1,28 +1,5 @@
 [
   {
-    "ts": "2026-09-12T11:17Z",
-    "mode": "boards",
-    "per_source": {
-      "greenhouse": {
-        "fetched": 14922,
-        "title_ok": 2135,
-        "loc_ok": 844,
-        "new": 4,
-        "emailed": 4,
-        "errors": 1
-      },
-      "lever": {
-        "fetched": 45263,
-        "title_ok": 5672,
-        "loc_ok": 1758,
-        "new": 6,
-        "emailed": 6
-      }
-    },
-    "duration_s": 53.3,
-    "cursor": 6000
-  },
-  {
     "ts": "2026-09-12T15:31Z",
     "mode": "boards",
     "per_source": {
@@ -29926,5 +29903,42 @@
     },
     "duration_s": 9.0,
     "cursor": null
+  },
+  {
+    "ts": "2026-12-21T05:27Z",
+    "mode": "boards",
+    "per_source": {
+      "greenhouse": {
+        "fetched": 4036,
+        "title_ok": 1063,
+        "loc_ok": 453,
+        "new": 0,
+        "emailed": 0
+      },
+      "lever": {
+        "fetched": 629,
+        "title_ok": 143,
+        "loc_ok": 97,
+        "new": 0,
+        "emailed": 0
+      },
+      "workday": {
+        "fetched": 4,
+        "title_ok": 2,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0,
+        "errors": 19
+      },
+      "ashby": {
+        "fetched": 1,
+        "title_ok": 1,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0
+      }
+    },
+    "duration_s": 33.7,
+    "cursor": 400
   }
 ]
