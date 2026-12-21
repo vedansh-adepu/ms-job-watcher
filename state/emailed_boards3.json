@@ -671942,5 +671942,31 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-21T06:31:11.694889+00:00",
     "emailed_utc": "2026-12-21T06:31:11.694889+00:00"
+  },
+  {
+    "job_id": "workday:cars:cars:req:JR11441",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Cars",
+    "title": "Principal Software Engineer",
+    "location": "United States, Remote",
+    "posted": "Posted 11 Days Ago",
+    "url": "https://cars.wd12.myworkdayjobs.com/en-US/cars/job/United-States-Remote/Principal-Software-Engineer_JR11441",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-21T16:21:43.419078+00:00",
+    "emailed_utc": "2026-12-21T16:21:43.419078+00:00"
+  },
+  {
+    "job_id": "workday:cars:cars:req:JR11417",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Cars",
+    "title": "Principal Security Engineer",
+    "location": "United States, Remote",
+    "posted": "Posted 12 Days Ago",
+    "url": "https://cars.wd12.myworkdayjobs.com/en-US/cars/job/United-States-Remote/Principal-Security-Engineer_JR11417",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-21T16:21:43.419078+00:00",
+    "emailed_utc": "2026-12-21T16:21:43.419078+00:00"
   }
 ]
