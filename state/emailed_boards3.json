@@ -671968,5 +671968,31 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-21T16:21:43.419078+00:00",
     "emailed_utc": "2026-12-21T16:21:43.419078+00:00"
+  },
+  {
+    "job_id": "workday:ccsbts:ccsbts:req:JR108824",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Ccsbts",
+    "title": "Engineer",
+    "location": "Denver, CO",
+    "posted": "Posted Yesterday",
+    "url": "https://ccsbts.wd12.myworkdayjobs.com/en-US/ccsbts/job/Denver-CO/Engineer_JR108824",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-22T10:54:05.825755+00:00",
+    "emailed_utc": "2026-12-22T10:54:05.825755+00:00"
+  },
+  {
+    "job_id": "workday:ccsbts:ccsbts:req:JR108645",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Ccsbts",
+    "title": "Utility Engineer",
+    "location": "Fresno, CA",
+    "posted": "Posted 8 Days Ago",
+    "url": "https://ccsbts.wd12.myworkdayjobs.com/en-US/ccsbts/job/Fresno-CA/Utility-Engineer_JR108645",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-22T10:54:05.825755+00:00",
+    "emailed_utc": "2026-12-22T10:54:05.825755+00:00"
   }
 ]
