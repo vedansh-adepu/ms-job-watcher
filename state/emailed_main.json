@@ -64387,5 +64387,70 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-21T22:33:47.239305+00:00",
     "emailed_utc": "2026-12-21T22:33:47.239305+00:00"
+  },
+  {
+    "job_id": "amazon:0482a6f4-d2aa-413b-85fb-ca92ca5a6705",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer, Data Analytics Integration AI and Platform Excellence",
+    "location": "US, NY, New York",
+    "posted": "December 22, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-22T06:36:58.829119+00:00",
+    "emailed_utc": "2026-12-22T06:36:58.829119+00:00"
+  },
+  {
+    "job_id": "amazon:5fc8831d-636a-4bd4-85f5-4a28e1725f7a",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer, EC2 Instance Networking",
+    "location": "US, WA, Seattle",
+    "posted": "December 21, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10632907/software-development-engineer-ec2-instance-networking",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-22T06:36:58.829119+00:00",
+    "emailed_utc": "2026-12-22T06:36:58.829119+00:00"
+  },
+  {
+    "job_id": "amazon:f97cf25d-9473-4831-8a78-f0d462f0d052",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, PowerGrid",
+    "location": "US, WA, Seattle",
+    "posted": "December 21, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10634677/software-development-engineer-ii-powergrid",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-22T06:36:58.829119+00:00",
+    "emailed_utc": "2026-12-22T06:36:58.829119+00:00"
+  },
+  {
+    "job_id": "amazon:4cfbeb45-2a34-4783-aaec-babf18718285",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Amazon Dedicated Cloud Engineer, ADC2S",
+    "location": "US, WA, Seattle",
+    "posted": "December 21, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10634794/amazon-dedicated-cloud-engineer-adc2s",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-22T06:36:58.829119+00:00",
+    "emailed_utc": "2026-12-22T06:36:58.829119+00:00"
+  },
+  {
+    "job_id": "amazon:0aeaf675-70e0-4346-8899-7bb300337b65",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Machine Learning Engineer, EXR OPS Tech Team",
+    "location": "US, WA, Bellevue",
+    "posted": "December 14, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10628801/machine-learning-engineer-exr-ops-tech-team",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-22T06:36:58.829119+00:00",
+    "emailed_utc": "2026-12-22T06:36:58.829119+00:00"
   }
 ]
