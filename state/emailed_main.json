@@ -64452,5 +64452,57 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-22T06:36:58.829119+00:00",
     "emailed_utc": "2026-12-22T06:36:58.829119+00:00"
+  },
+  {
+    "job_id": "amazon:9f8c8173-bf30-4d65-8f25-6a6255f9dd06",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, Video Edge, Amazon Interactive Video Service",
+    "location": "US, CA, San Francisco",
+    "posted": "December 22, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10631665/software-development-engineer-ii-video-edge-amazon-interactive-video-service",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-22T16:41:48.224785+00:00",
+    "emailed_utc": "2026-12-22T16:41:48.224785+00:00"
+  },
+  {
+    "job_id": "amazon:74903bda-c86d-4927-b21d-2fdb5aea658c",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, SBS Specialized Detections Team",
+    "location": "US, NY, New York",
+    "posted": "December 22, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10635312/software-development-engineer-ii-sbs-specialized-detections-team",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-22T16:41:48.224785+00:00",
+    "emailed_utc": "2026-12-22T16:41:48.224785+00:00"
+  },
+  {
+    "job_id": "amazon:39d8155e-0be4-4cca-9fd4-7c51c356ec43",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Dev Engineer, Key Management Service",
+    "location": "US, WA, Seattle",
+    "posted": "December 22, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-22T16:41:48.224785+00:00",
+    "emailed_utc": "2026-12-22T16:41:48.224785+00:00"
+  },
+  {
+    "job_id": "amazon:67ff02f7-12b1-4d15-b246-00867dae4bf3",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Sr. Applied Scientist, Agent Evaluation and Experimentation, DTx Science",
+    "location": "US, NY, New York",
+    "posted": "December 22, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10635356/sr-applied-scientist-agent-evaluation-and-experimentation-dtx-science",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-22T16:41:48.224785+00:00",
+    "emailed_utc": "2026-12-22T16:41:48.224785+00:00"
   }
 ]
