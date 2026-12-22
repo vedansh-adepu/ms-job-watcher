@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22T10:49:19.302848+00:00",
+  "updated_utc": "2026-12-22T19:42:06.754576+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5711,6 +5711,96 @@
       "first_seen_utc": "2026-12-22T02:54:14.972335+00:00",
       "last_seen_utc": "2026-12-22T02:54:14.972335+00:00",
       "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:adelphigraduatecareers": {
+      "first_seen_utc": "2026-12-22T19:40:16.848685+00:00",
+      "last_seen_utc": "2026-12-22T19:40:16.848685+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:adelphiresearch": {
+      "first_seen_utc": "2026-12-22T19:40:16.850017+00:00",
+      "last_seen_utc": "2026-12-22T19:40:16.850017+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:adelphirealworld": {
+      "first_seen_utc": "2026-12-22T19:40:16.855089+00:00",
+      "last_seen_utc": "2026-12-22T19:40:16.855089+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:airia": {
+      "first_seen_utc": "2026-12-22T19:40:17.233455+00:00",
+      "last_seen_utc": "2026-12-22T19:40:17.233455+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:bettinghero": {
+      "first_seen_utc": "2026-12-22T19:40:20.011172+00:00",
+      "last_seen_utc": "2026-12-22T19:40:20.011172+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:biolumina": {
+      "first_seen_utc": "2026-12-22T19:40:20.206771+00:00",
+      "last_seen_utc": "2026-12-22T19:40:20.206771+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:dagsterlabs": {
+      "first_seen_utc": "2026-12-22T19:41:03.851368+00:00",
+      "last_seen_utc": "2026-12-22T19:41:03.851368+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:defenseunicorns": {
+      "first_seen_utc": "2026-12-22T19:41:04.184715+00:00",
+      "last_seen_utc": "2026-12-22T19:41:04.184715+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:firstprinciples": {
+      "first_seen_utc": "2026-12-22T19:42:01.185285+00:00",
+      "last_seen_utc": "2026-12-22T19:42:01.185285+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:hcg": {
+      "first_seen_utc": "2026-12-22T19:42:03.408121+00:00",
+      "last_seen_utc": "2026-12-22T19:42:03.408121+00:00",
+      "platform": "greenhouse",
       "company": "",
       "board_url": "",
       "last_status": 404,
