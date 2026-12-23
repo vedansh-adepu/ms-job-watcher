@@ -64673,5 +64673,44 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-22T22:58:30.774048+00:00",
     "emailed_utc": "2026-12-22T22:58:30.774048+00:00"
+  },
+  {
+    "job_id": "amazon:e7b0cae2-e004-4550-9a9e-f0b23dd7dad0",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer, AFX RAI",
+    "location": "US, MA, Boston",
+    "posted": "December 23, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10634487/software-development-engineer-afx-rai",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-23T05:52:26.199280+00:00",
+    "emailed_utc": "2026-12-23T05:52:26.199280+00:00"
+  },
+  {
+    "job_id": "microsoft:1970393557140540",
+    "pipeline": "main",
+    "platform": "microsoft",
+    "company": "Microsoft",
+    "title": "Senior Physical Design Engineer",
+    "location": "Hillsboro, OR, US",
+    "posted": "2026-12-22 18:28 UTC",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557140540",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-23T05:52:26.199280+00:00",
+    "emailed_utc": "2026-12-23T05:52:26.199280+00:00"
+  },
+  {
+    "job_id": "amazon:8cb8e931-a8de-46ed-ba4d-8e065803c672",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Senior Software Development Engineer, SDN Delivery, Amazon LEO",
+    "location": "US, WA, Redmond",
+    "posted": "December 22, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10636215/senior-software-development-engineer-sdn-delivery-amazon-leo",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-23T05:52:26.199280+00:00",
+    "emailed_utc": "2026-12-23T05:52:26.199280+00:00"
   }
 ]
