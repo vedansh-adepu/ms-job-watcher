@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22T19:42:06.754576+00:00",
+  "updated_utc": "2026-12-23T01:48:35.916710+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5800,6 +5800,33 @@
     "greenhouse:hcg": {
       "first_seen_utc": "2026-12-22T19:42:03.408121+00:00",
       "last_seen_utc": "2026-12-22T19:42:03.408121+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:omnicomhealth": {
+      "first_seen_utc": "2026-12-23T01:47:02.102783+00:00",
+      "last_seen_utc": "2026-12-23T01:47:02.102783+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:sfox": {
+      "first_seen_utc": "2026-12-23T01:48:01.485247+00:00",
+      "last_seen_utc": "2026-12-23T01:48:01.485247+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:snowcompanies": {
+      "first_seen_utc": "2026-12-23T01:48:02.091592+00:00",
+      "last_seen_utc": "2026-12-23T01:48:02.091592+00:00",
       "platform": "greenhouse",
       "company": "",
       "board_url": "",
