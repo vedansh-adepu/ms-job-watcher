@@ -64712,5 +64712,83 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-23T05:52:26.199280+00:00",
     "emailed_utc": "2026-12-23T05:52:26.199280+00:00"
+  },
+  {
+    "job_id": "microsoft:1970393557140417",
+    "pipeline": "main",
+    "platform": "microsoft",
+    "company": "Microsoft",
+    "title": "Software Engineer II",
+    "location": "Redmond, WA, US",
+    "posted": "2026-12-23 16:45 UTC",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557140417",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-23T20:38:17.318109+00:00",
+    "emailed_utc": "2026-12-23T20:38:17.318109+00:00"
+  },
+  {
+    "job_id": "amazon:f5351a77-3e85-44c8-aeab-171e9a2d9fb7",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer, AWS Central SDE Team",
+    "location": "US, WA, Seattle",
+    "posted": "December 23, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10636899/software-development-engineer-aws-central-sde-team",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-23T20:38:17.318109+00:00",
+    "emailed_utc": "2026-12-23T20:38:17.318109+00:00"
+  },
+  {
+    "job_id": "amazon:d4897d5f-0141-4b78-b058-fd4f54a475cf",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, Amazon Security Data Engineering, BOAT",
+    "location": "US, VA, Herndon",
+    "posted": "December 23, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10636599/software-development-engineer-ii-amazon-security-data-engineering-boat",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-23T20:38:17.318109+00:00",
+    "emailed_utc": "2026-12-23T20:38:17.318109+00:00"
+  },
+  {
+    "job_id": "microsoft:1970393557151067",
+    "pipeline": "main",
+    "platform": "microsoft",
+    "company": "Microsoft",
+    "title": "Senior Security Engineer",
+    "location": "Redmond, WA, US",
+    "posted": "2026-12-23 20:13 UTC",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557151067",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-23T20:38:17.318109+00:00",
+    "emailed_utc": "2026-12-23T20:38:17.318109+00:00"
+  },
+  {
+    "job_id": "amazon:441cdecc-72de-4ef9-9550-5a8fa4448ce4",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "System Development Engineer, RDS for Oracle",
+    "location": "US, WA, Redmond",
+    "posted": "December 23, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10636920/system-development-engineer-rds-for-oracle",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-23T20:38:17.318109+00:00",
+    "emailed_utc": "2026-12-23T20:38:17.318109+00:00"
+  },
+  {
+    "job_id": "amazon:dc9ec5f9-5225-42f3-83cf-cf3fa2f0a040",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Senior Linux Kernel Developer, Amazon Linux",
+    "location": "US, WA, Seattle",
+    "posted": "December 23, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10635011/senior-linux-kernel-developer-amazon-linux",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-23T20:38:17.318109+00:00",
+    "emailed_utc": "2026-12-23T20:38:17.318109+00:00"
   }
 ]
