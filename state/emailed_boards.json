@@ -490683,5 +490683,83 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-24T01:25:44.602528+00:00",
     "emailed_utc": "2026-12-24T01:25:44.602528+00:00"
+  },
+  {
+    "job_id": "greenhouse:schonfeld:8511406",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Schonfeld",
+    "title": "Data Analyst",
+    "location": "New York, New York, United States",
+    "posted": "2026-12-23T09:55:19-05:00",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8511406",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-24T10:12:25.728846+00:00",
+    "emailed_utc": "2026-12-24T10:12:25.728846+00:00"
+  },
+  {
+    "job_id": "greenhouse:aypapower:5514425008",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Aypapower",
+    "title": "Sr. Performance Engineer",
+    "location": "United States",
+    "posted": "2026-12-22T15:11:45-05:00",
+    "url": "https://job-boards.greenhouse.io/aypapower/jobs/5514425008",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-24T10:12:25.728846+00:00",
+    "emailed_utc": "2026-12-24T10:12:25.728846+00:00"
+  },
+  {
+    "job_id": "greenhouse:antora:6303958004",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Antora",
+    "title": "Senior / Staff Structural Engineer",
+    "location": "San Jose, CA",
+    "posted": "2026-12-23T12:43:45-05:00",
+    "url": "https://job-boards.greenhouse.io/antora/jobs/6303958004",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-24T10:12:25.728846+00:00",
+    "emailed_utc": "2026-12-24T10:12:25.728846+00:00"
+  },
+  {
+    "job_id": "greenhouse:impiricus:5519287008",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Impiricus",
+    "title": "Data Platform & Integration Engineer (Contract)",
+    "location": "Remote, USA",
+    "posted": "2026-12-23T15:15:04-05:00",
+    "url": "https://job-boards.greenhouse.io/impiricus/jobs/5519287008",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-24T10:12:25.728846+00:00",
+    "emailed_utc": "2026-12-24T10:12:25.728846+00:00"
+  },
+  {
+    "job_id": "greenhouse:neuralink:8242806003",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Neuralink",
+    "title": "Mechanical Engineer, Pathfinding",
+    "location": "South San Francisco, California, United States",
+    "posted": "2026-12-24T00:00:35-05:00",
+    "url": "https://boards.greenhouse.io/neuralink/jobs/8242806003?gh_jid=8242806003",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-24T10:12:25.728846+00:00",
+    "emailed_utc": "2026-12-24T10:12:25.728846+00:00"
+  },
+  {
+    "job_id": "greenhouse:lucidmotors:5336452007",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Lucidmotors",
+    "title": "Sr. EMC Design and Simulation Engineer",
+    "location": "Newark, CA",
+    "posted": "2026-12-23T18:39:21-05:00",
+    "url": "https://lucidmotors.com/careers/search/5336452007?gh_jid=5336452007",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-24T10:12:25.728846+00:00",
+    "emailed_utc": "2026-12-24T10:12:25.728846+00:00"
   }
 ]
