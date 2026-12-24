@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T10:58:30.911993+00:00",
+  "updated_utc": "2026-12-24T19:19:03.225226+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5864,6 +5864,69 @@
       "first_seen_utc": "2026-12-24T10:58:02.112520+00:00",
       "last_seen_utc": "2026-12-24T10:58:02.112520+00:00",
       "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:boltjobs": {
+      "first_seen_utc": "2026-12-24T19:16:46.955124+00:00",
+      "last_seen_utc": "2026-12-24T19:16:46.955124+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:bumbleinc": {
+      "first_seen_utc": "2026-12-24T19:16:48.564937+00:00",
+      "last_seen_utc": "2026-12-24T19:16:48.564937+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:cabonorte": {
+      "first_seen_utc": "2026-12-24T19:16:48.846639+00:00",
+      "last_seen_utc": "2026-12-24T19:16:48.846639+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:kogniz": {
+      "first_seen_utc": "2026-12-24T19:17:48.427920+00:00",
+      "last_seen_utc": "2026-12-24T19:17:48.427920+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:lacunatechnologies": {
+      "first_seen_utc": "2026-12-24T19:17:48.925621+00:00",
+      "last_seen_utc": "2026-12-24T19:17:48.925621+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:rylo": {
+      "first_seen_utc": "2026-12-24T19:18:16.815806+00:00",
+      "last_seen_utc": "2026-12-24T19:18:16.815806+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:skipscooters": {
+      "first_seen_utc": "2026-12-24T19:18:20.124629+00:00",
+      "last_seen_utc": "2026-12-24T19:18:20.124629+00:00",
+      "platform": "lever",
       "company": "",
       "board_url": "",
       "last_status": 404,
