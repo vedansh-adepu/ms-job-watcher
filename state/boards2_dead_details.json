@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T01:58:05.713020+00:00",
+  "updated_utc": "2026-12-24T10:58:30.911993+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5854,6 +5854,15 @@
     "greenhouse:finsterai": {
       "first_seen_utc": "2026-12-24T01:58:00.697206+00:00",
       "last_seen_utc": "2026-12-24T01:58:00.697206+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:sourcingcour": {
+      "first_seen_utc": "2026-12-24T10:58:02.112520+00:00",
+      "last_seen_utc": "2026-12-24T10:58:02.112520+00:00",
       "platform": "greenhouse",
       "company": "",
       "board_url": "",
