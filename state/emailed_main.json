@@ -64985,5 +64985,70 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-24T10:10:17.955859+00:00",
     "emailed_utc": "2026-12-24T10:10:17.955859+00:00"
+  },
+  {
+    "job_id": "amazon:5f7a77ea-3a4e-401d-8f49-7bf453d3374f",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, EC2, EC2 Capacity Blocks",
+    "location": "US, WA, Seattle",
+    "posted": "December 24, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10636896/software-development-engineer-ii-ec2-ec2-capacity-blocks",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-24T18:41:23.168806+00:00",
+    "emailed_utc": "2026-12-24T18:41:23.168806+00:00"
+  },
+  {
+    "job_id": "amazon:66399b6a-d699-4d71-85e1-033ba7771f07",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ10646202",
+    "location": "US, TX, Dallas",
+    "posted": "December 23, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10637086/software-dev-engineer-ii-amz10646202",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-24T18:41:23.168806+00:00",
+    "emailed_utc": "2026-12-24T18:41:23.168806+00:00"
+  },
+  {
+    "job_id": "amazon:d2eb8ca5-e5a4-4136-b697-f569cf7a5c52",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Senior Software Development Engineer, Network Operations",
+    "location": "US, WA, Redmond",
+    "posted": "December 24, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10637337/senior-software-development-engineer-network-operations",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-24T18:41:23.168806+00:00",
+    "emailed_utc": "2026-12-24T18:41:23.168806+00:00"
+  },
+  {
+    "job_id": "amazon:88d37a3f-4fba-469d-aece-f5149278e741",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Dev Engineer - II, AtoZ Nexus Team",
+    "location": "US, WA, Bellevue",
+    "posted": "December 24, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10637371/software-dev-engineer-ii-atoz-nexus-team",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-24T18:41:23.168806+00:00",
+    "emailed_utc": "2026-12-24T18:41:23.168806+00:00"
+  },
+  {
+    "job_id": "amazon:e4f80ed6-590f-467b-b399-9c925b997e07",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Senior Software Development Engineer, AZA",
+    "location": "US, WA, Bellevue",
+    "posted": "December 24, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10637370/senior-software-development-engineer-aza",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-24T18:41:23.168806+00:00",
+    "emailed_utc": "2026-12-24T18:41:23.168806+00:00"
   }
 ]
