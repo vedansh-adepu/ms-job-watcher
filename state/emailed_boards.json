@@ -491086,5 +491086,57 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-24T18:43:07.611579+00:00",
     "emailed_utc": "2026-12-24T18:43:07.611579+00:00"
+  },
+  {
+    "job_id": "greenhouse:didi:8512535",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "didi",
+    "title": "Machine Learning Engineer - Agentic AI",
+    "location": "San Jose, CA",
+    "posted": "2026-12-23T20:41:02-05:00",
+    "url": "https://job-boards.greenhouse.io/didi/jobs/8512535",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-25T01:17:36.346027+00:00",
+    "emailed_utc": "2026-12-25T01:17:36.346027+00:00"
+  },
+  {
+    "job_id": "greenhouse:didi:8512533",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "didi",
+    "title": "Senior Staff Software Engineer",
+    "location": "San Jose, CA",
+    "posted": "2026-12-23T23:42:47-05:00",
+    "url": "https://job-boards.greenhouse.io/didi/jobs/8512533",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-25T01:17:36.346027+00:00",
+    "emailed_utc": "2026-12-25T01:17:36.346027+00:00"
+  },
+  {
+    "job_id": "greenhouse:doordashusa:8509031",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "doordashusa",
+    "title": "Associate Manager - Dashmart, Operational Analytics",
+    "location": "Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
+    "posted": "2026-12-24T06:54:00-05:00",
+    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8509031",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-25T01:17:36.346027+00:00",
+    "emailed_utc": "2026-12-25T01:17:36.346027+00:00"
+  },
+  {
+    "job_id": "greenhouse:gitlab:8999384002",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "GitLab",
+    "title": "Senior Revenue Analytics Analyst ",
+    "location": "Remote, United States",
+    "posted": "2026-12-24T09:48:59-05:00",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-25T01:17:36.346027+00:00",
+    "emailed_utc": "2026-12-25T01:17:36.346027+00:00"
   }
 ]
