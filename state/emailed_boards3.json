@@ -672592,5 +672592,70 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-24T19:18:56.129868+00:00",
     "emailed_utc": "2026-12-24T19:18:56.129868+00:00"
+  },
+  {
+    "job_id": "workday:cni:cni:req:R9858",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Cni",
+    "title": "BI/QlikSense Software Developer",
+    "location": "Silver Spring, MD",
+    "posted": "Posted 10 Days Ago",
+    "url": "https://cni.wd503.myworkdayjobs.com/en-US/cni/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-25T01:57:33.988065+00:00",
+    "emailed_utc": "2026-12-25T01:57:33.988065+00:00"
+  },
+  {
+    "job_id": "workday:cni:cni:req:R9844",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Cni",
+    "title": "Security Engineer III",
+    "location": "Reston, VA",
+    "posted": "Posted Today",
+    "url": "https://cni.wd503.myworkdayjobs.com/en-US/cni/job/Reston-VA/Security-Engineer-III_R9844",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-25T01:57:33.988065+00:00",
+    "emailed_utc": "2026-12-25T01:57:33.988065+00:00"
+  },
+  {
+    "job_id": "workday:cni:cni:req:R9861",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Cni",
+    "title": "Endpoint Security Engineer - Linux/Unix & Specialized Systems",
+    "location": "Bethesda, MD",
+    "posted": "Posted 3 Days Ago",
+    "url": "https://cni.wd503.myworkdayjobs.com/en-US/cni/job/Bethesda-MD/Endpoint-Security-Engineer---Linux-Unix---Specialized-Systems_R9861",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-25T01:57:33.988065+00:00",
+    "emailed_utc": "2026-12-25T01:57:33.988065+00:00"
+  },
+  {
+    "job_id": "workday:cni:cni:req:R9692",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Cni",
+    "title": "Systems Engineer - TS/SCI Clearance",
+    "location": "Colorado Springs, CO",
+    "posted": "Posted 3 Days Ago",
+    "url": "https://cni.wd503.myworkdayjobs.com/en-US/cni/job/Colorado-Springs-CO/Systems-Engineer-II---TS-SCI-Clearance_R9692",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-25T01:57:33.988065+00:00",
+    "emailed_utc": "2026-12-25T01:57:33.988065+00:00"
+  },
+  {
+    "job_id": "workday:cni:cni:req:R9686",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Cni",
+    "title": "Systems Integration Engineer III",
+    "location": "Bethesda, MD",
+    "posted": "Posted 8 Days Ago",
+    "url": "https://cni.wd503.myworkdayjobs.com/en-US/cni/job/Bethesda-MD/Systems-Engineer-III_R9686",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-25T01:57:33.988065+00:00",
+    "emailed_utc": "2026-12-25T01:57:33.988065+00:00"
   }
 ]
