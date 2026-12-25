@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T01:50:14.241053+00:00",
+  "updated_utc": "2026-12-25T11:08:31.342487+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -5927,6 +5927,15 @@
       "first_seen_utc": "2026-12-24T19:18:20.124629+00:00",
       "last_seen_utc": "2026-12-24T19:18:20.124629+00:00",
       "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:entreehealth": {
+      "first_seen_utc": "2026-12-25T11:08:00.018710+00:00",
+      "last_seen_utc": "2026-12-25T11:08:00.018710+00:00",
+      "platform": "greenhouse",
       "company": "",
       "board_url": "",
       "last_status": 404,
