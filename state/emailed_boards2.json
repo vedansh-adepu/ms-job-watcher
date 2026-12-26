@@ -227446,5 +227446,57 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-26T17:54:02.792326+00:00",
     "emailed_utc": "2026-12-26T17:54:02.792326+00:00"
+  },
+  {
+    "job_id": "greenhouse:jobsatphamily:5520295008",
+    "pipeline": "boards2",
+    "platform": "greenhouse",
+    "company": "jobsatphamily",
+    "title": "Senior Software Engineer (Value Based Care)",
+    "location": "Chicago, IL",
+    "posted": "2026-12-26T00:12:39-05:00",
+    "url": "https://job-boards.greenhouse.io/jobsatphamily/jobs/5520295008",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-26T22:29:20.499429+00:00",
+    "emailed_utc": "2026-12-26T22:29:20.499429+00:00"
+  },
+  {
+    "job_id": "greenhouse:pubmatic:5519976008",
+    "pipeline": "boards2",
+    "platform": "greenhouse",
+    "company": "pubmatic",
+    "title": "Principal/Senior Software Engineer - Mobile Monetization (Data Analytics)",
+    "location": "Pune, IN",
+    "posted": "2026-12-24T04:13:11-05:00",
+    "url": "https://pubmatic.com/job/?gh_jid=5519976008",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-26T22:29:20.499429+00:00",
+    "emailed_utc": "2026-12-26T22:29:20.499429+00:00"
+  },
+  {
+    "job_id": "greenhouse:pubmatic:5514711008",
+    "pipeline": "boards2",
+    "platform": "greenhouse",
+    "company": "pubmatic",
+    "title": "Senior Data Engineer Analyst",
+    "location": "Pune, IN",
+    "posted": "2026-12-21T00:23:29-05:00",
+    "url": "https://pubmatic.com/job/?gh_jid=5514711008",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-26T22:29:20.499429+00:00",
+    "emailed_utc": "2026-12-26T22:29:20.499429+00:00"
+  },
+  {
+    "job_id": "greenhouse:thedurstorganization:4564881009",
+    "pipeline": "boards2",
+    "platform": "greenhouse",
+    "company": "thedurstorganization",
+    "title": "Engineer 20 & 30 Halletts Point",
+    "location": "20 HALLETTS POINT, ASTORIA, NY 11102",
+    "posted": "2026-12-22T11:30:00-05:00",
+    "url": "https://job-boards.greenhouse.io/thedurstorganization/jobs/4564881009",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-26T22:29:20.499429+00:00",
+    "emailed_utc": "2026-12-26T22:29:20.499429+00:00"
   }
 ]
