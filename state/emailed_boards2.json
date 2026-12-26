@@ -227420,5 +227420,31 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-26T01:48:53.538394+00:00",
     "emailed_utc": "2026-12-26T01:48:53.538394+00:00"
+  },
+  {
+    "job_id": "greenhouse:dragos:5496749008",
+    "pipeline": "boards2",
+    "platform": "greenhouse",
+    "company": "dragos",
+    "title": "AI Engineering Manager",
+    "location": "United States",
+    "posted": "2026-12-24T13:29:34-05:00",
+    "url": "https://job-boards.greenhouse.io/dragos/jobs/5496749008",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-26T17:54:02.792326+00:00",
+    "emailed_utc": "2026-12-26T17:54:02.792326+00:00"
+  },
+  {
+    "job_id": "greenhouse:echodynecorp:4737851006",
+    "pipeline": "boards2",
+    "platform": "greenhouse",
+    "company": "echodynecorp",
+    "title": "Contract Engineering Technician - 6 month contract",
+    "location": "Kirkland, WA",
+    "posted": "2026-12-23T13:28:29-05:00",
+    "url": "https://job-boards.greenhouse.io/echodynecorp/jobs/4737851006",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-26T17:54:02.792326+00:00",
+    "emailed_utc": "2026-12-26T17:54:02.792326+00:00"
   }
 ]
