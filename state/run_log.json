@@ -1,49 +1,5 @@
 [
   {
-    "ts": "2026-09-18T04:41Z",
-    "mode": "boards",
-    "per_source": {
-      "greenhouse": {
-        "fetched": 11439,
-        "title_ok": 3834,
-        "loc_ok": 2297,
-        "new": 70,
-        "emailed": 70
-      },
-      "lever": {
-        "fetched": 642,
-        "title_ok": 67,
-        "loc_ok": 47,
-        "new": 11,
-        "emailed": 11
-      },
-      "ashby": {
-        "fetched": 158,
-        "title_ok": 42,
-        "loc_ok": 0,
-        "new": 0,
-        "emailed": 0
-      },
-      "smartrecruiters": {
-        "fetched": 1333,
-        "title_ok": 282,
-        "loc_ok": 122,
-        "new": 4,
-        "emailed": 4
-      },
-      "workday": {
-        "fetched": 9632,
-        "title_ok": 2422,
-        "loc_ok": 840,
-        "new": 113,
-        "emailed": 115,
-        "errors": 1
-      }
-    },
-    "duration_s": 96.1,
-    "cursor": 200
-  },
-  {
     "ts": "2026-09-18T05:14Z",
     "mode": "boards",
     "per_source": {
@@ -29670,5 +29626,55 @@
     },
     "duration_s": 20.5,
     "cursor": 1200
+  },
+  {
+    "ts": "2026-12-28T00:58Z",
+    "mode": "main",
+    "per_source": {
+      "microsoft": {
+        "fetched": 155,
+        "title_ok": 84,
+        "loc_ok": 84,
+        "new": 0,
+        "emailed": 0
+      },
+      "amazon": {
+        "fetched": 300,
+        "title_ok": 279,
+        "loc_ok": 279,
+        "new": 0,
+        "emailed": 0
+      },
+      "nvidia": {
+        "fetched": 20,
+        "title_ok": 20,
+        "loc_ok": 20,
+        "new": 0,
+        "emailed": 0
+      },
+      "goldman_sachs": {
+        "fetched": 0,
+        "title_ok": 0,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0
+      },
+      "ibm": {
+        "fetched": 9,
+        "title_ok": 6,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0
+      },
+      "oracle": {
+        "fetched": 0,
+        "title_ok": 0,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0
+      }
+    },
+    "duration_s": 10.0,
+    "cursor": null
   }
 ]
