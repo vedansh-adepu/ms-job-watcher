@@ -65128,5 +65128,70 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-28T11:14:55.331499+00:00",
     "emailed_utc": "2026-12-28T11:14:55.331499+00:00"
+  },
+  {
+    "job_id": "microsoft:1970393557159027",
+    "pipeline": "main",
+    "platform": "microsoft",
+    "company": "Microsoft",
+    "title": "Software Engineer",
+    "location": "Redmond, WA, US",
+    "posted": "2026-12-28 19:30 UTC",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-28T22:21:27.448580+00:00",
+    "emailed_utc": "2026-12-28T22:21:27.448580+00:00"
+  },
+  {
+    "job_id": "amazon:3c6ed6c4-6da1-4b88-a200-b90ae31fd2a0",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer, Fleet Telematics and Traceability",
+    "location": "US, WA, Bellevue",
+    "posted": "December 28, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-28T22:21:27.448580+00:00",
+    "emailed_utc": "2026-12-28T22:21:27.448580+00:00"
+  },
+  {
+    "job_id": "amazon:2c5e5138-97ff-4d96-bcd5-89158264a03d",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, Prime Air",
+    "location": "US, WA, Seattle",
+    "posted": "December 28, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10638100/software-development-engineer-ii-prime-air",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-28T22:21:27.448580+00:00",
+    "emailed_utc": "2026-12-28T22:21:27.448580+00:00"
+  },
+  {
+    "job_id": "nvidia:893399617078",
+    "pipeline": "main",
+    "platform": "nvidia",
+    "company": "NVIDIA",
+    "title": "Senior Software Engineer, JAX",
+    "location": "Santa Clara, CA, US",
+    "posted": "2026-12-28 00:00 UTC",
+    "url": "https://nvidia.eightfold.ai/careers/job/893399617078",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-28T22:21:27.448580+00:00",
+    "emailed_utc": "2026-12-28T22:21:27.448580+00:00"
+  },
+  {
+    "job_id": "amazon:839d2da9-3586-4117-8762-f3438ec70743",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Sr Drone Navigation Applied Scientist, Prime Air, Drone Guidance Navigation and Controls",
+    "location": "US, WA, Seattle",
+    "posted": "December 28, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10637975/sr-drone-navigation-applied-scientist-prime-air-drone-guidance-navigation-and-controls",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-28T22:21:27.448580+00:00",
+    "emailed_utc": "2026-12-28T22:21:27.448580+00:00"
   }
 ]
