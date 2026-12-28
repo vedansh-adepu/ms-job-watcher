@@ -673138,5 +673138,18 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-27T14:04:40.741628+00:00",
     "emailed_utc": "2026-12-27T14:04:40.741628+00:00"
+  },
+  {
+    "job_id": "workday:dinebrands:dinecareers:req:JR2358",
+    "pipeline": "boards3",
+    "platform": "workday",
+    "company": "Dinebrands",
+    "title": "Senior Software Engineer",
+    "location": "Pasadena, CA",
+    "posted": "Posted 20 Days Ago",
+    "url": "https://dinebrands.wd503.myworkdayjobs.com/en-US/dinecareers/job/Pasadena-CA/Senior-Software-Engineer_JR2358",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-28T12:34:57.575006+00:00",
+    "emailed_utc": "2026-12-28T12:34:57.575006+00:00"
   }
 ]
