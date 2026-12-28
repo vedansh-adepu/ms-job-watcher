@@ -1,21 +1,5 @@
 [
   {
-    "ts": "2026-09-18T11:51Z",
-    "mode": "boards",
-    "per_source": {
-      "greenhouse": {
-        "fetched": 49627,
-        "title_ok": 7454,
-        "loc_ok": 3132,
-        "new": 43,
-        "emailed": 43,
-        "errors": 2
-      }
-    },
-    "duration_s": 45.6,
-    "cursor": 4000
-  },
-  {
     "ts": "2026-09-18T16:23Z",
     "mode": "boards",
     "per_source": {
@@ -29671,5 +29655,49 @@
     },
     "duration_s": 10.4,
     "cursor": null
+  },
+  {
+    "ts": "2026-12-28T11:17Z",
+    "mode": "boards",
+    "per_source": {
+      "greenhouse": {
+        "fetched": 10671,
+        "title_ok": 3665,
+        "loc_ok": 2328,
+        "new": 0,
+        "emailed": 0
+      },
+      "lever": {
+        "fetched": 663,
+        "title_ok": 56,
+        "loc_ok": 41,
+        "new": 0,
+        "emailed": 0
+      },
+      "ashby": {
+        "fetched": 141,
+        "title_ok": 25,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0
+      },
+      "smartrecruiters": {
+        "fetched": 1709,
+        "title_ok": 215,
+        "loc_ok": 82,
+        "new": 0,
+        "emailed": 0
+      },
+      "workday": {
+        "fetched": 500,
+        "title_ok": 195,
+        "loc_ok": 68,
+        "new": 0,
+        "emailed": 0,
+        "errors": 23
+      }
+    },
+    "duration_s": 22.8,
+    "cursor": 200
   }
 ]
