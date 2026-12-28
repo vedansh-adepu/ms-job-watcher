@@ -65089,5 +65089,44 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-25T01:16:05.604486+00:00",
     "emailed_utc": "2026-12-25T01:16:05.604486+00:00"
+  },
+  {
+    "job_id": "nvidia:893399598561",
+    "pipeline": "main",
+    "platform": "nvidia",
+    "company": "NVIDIA",
+    "title": "Senior System Software Engineer - GPU Power Management",
+    "location": "Santa Clara, CA, US",
+    "posted": "2026-12-27 00:00 UTC",
+    "url": "https://nvidia.eightfold.ai/careers/job/893399598561",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-28T11:14:55.331499+00:00",
+    "emailed_utc": "2026-12-28T11:14:55.331499+00:00"
+  },
+  {
+    "job_id": "amazon:482c77e5-677e-48be-8440-81973c67c547",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Senior Manager, Software Development, Amazon Leo",
+    "location": "US, WA, Redmond",
+    "posted": "December 28, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10637721/senior-manager-software-development-amazon-leo",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-28T11:14:55.331499+00:00",
+    "emailed_utc": "2026-12-28T11:14:55.331499+00:00"
+  },
+  {
+    "job_id": "amazon:0c54c109-f5ab-47d7-8f40-017dbe83be44",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Senior Manager, Software Development, Amazon Leo",
+    "location": "US, WA, Redmond",
+    "posted": "December 28, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10637720/senior-manager-software-development-amazon-leo",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-28T11:14:55.331499+00:00",
+    "emailed_utc": "2026-12-28T11:14:55.331499+00:00"
   }
 ]
