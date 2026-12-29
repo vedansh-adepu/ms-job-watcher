@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28T22:21:27.513202+00:00",
+  "updated_utc": "2026-12-29T06:58:49.476001+00:00",
   "seen_ids": [
     "amazon:0001a63d-f66e-4a08-9c9e-812ade17341b",
     "amazon:000ce82f-1ead-46da-bcec-66cfb3c67d76",
@@ -3059,6 +3059,7 @@
     "amazon:6abbfa6d-a906-43ce-a80b-8933a1bb7ebc",
     "amazon:6ac4c578-4b9d-4f42-a9d3-37807a27aecd",
     "amazon:6ac66126-ebd3-451b-9a11-a5119ae627c8",
+    "amazon:6ac6cdd1-9d23-49f3-87be-9a56629e4ebe",
     "amazon:6adc4834-881c-473a-aa0e-cf417a5ca4d3",
     "amazon:6ae8fd36-a2a0-45e6-815d-de98ad745c21",
     "amazon:6af6a052-506d-4b6b-b51a-dea7410d0f13",
@@ -4551,6 +4552,7 @@
     "amazon:9da1888e-cec8-4617-abb6-6a4ffdbeebcd",
     "amazon:9da2746b-9b3e-44ea-9f39-d80bc20b6a70",
     "amazon:9da8533f-d82d-4fd2-bfe1-1f04602a08e8",
+    "amazon:9daee7a8-52a4-43cf-9769-1f057ea095d2",
     "amazon:9dcde41b-e0b8-49c1-8015-94230cc61517",
     "amazon:9dcffe88-5617-4ca6-b0f1-ef53ce924949",
     "amazon:9dd51db1-66d6-4f77-b4d8-a43a7eb78bb2",
@@ -12398,6 +12400,8 @@
     "nvidia:893399446665",
     "nvidia:893399598561",
     "nvidia:893399617078",
+    "nvidia:893399617834",
+    "nvidia:893399618002",
     "oracle:334471",
     "oracle:334693",
     "oracle:335271",
