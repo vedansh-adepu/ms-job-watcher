@@ -65193,5 +65193,57 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-28T22:21:27.448580+00:00",
     "emailed_utc": "2026-12-28T22:21:27.448580+00:00"
+  },
+  {
+    "job_id": "nvidia:893399617834",
+    "pipeline": "main",
+    "platform": "nvidia",
+    "company": "NVIDIA",
+    "title": "System Software Engineer",
+    "location": "CA,US",
+    "posted": "2026-12-28 00:00 UTC",
+    "url": "https://nvidia.eightfold.ai/careers/job/893399617834",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-29T06:58:49.416202+00:00",
+    "emailed_utc": "2026-12-29T06:58:49.416202+00:00"
+  },
+  {
+    "job_id": "amazon:6ac6cdd1-9d23-49f3-87be-9a56629e4ebe",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer, Alexa International",
+    "location": "US, WA, Bellevue",
+    "posted": "December 28, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10633775/software-development-engineer-alexa-international",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-29T06:58:49.416202+00:00",
+    "emailed_utc": "2026-12-29T06:58:49.416202+00:00"
+  },
+  {
+    "job_id": "nvidia:893399618002",
+    "pipeline": "main",
+    "platform": "nvidia",
+    "company": "NVIDIA",
+    "title": "Senior System Software Engineer",
+    "location": "CA,US",
+    "posted": "2026-12-28 00:00 UTC",
+    "url": "https://nvidia.eightfold.ai/careers/job/893399618002",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-29T06:58:49.416202+00:00",
+    "emailed_utc": "2026-12-29T06:58:49.416202+00:00"
+  },
+  {
+    "job_id": "amazon:9daee7a8-52a4-43cf-9769-1f057ea095d2",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Principal Applied Scientist, Amazon Customer Service",
+    "location": "US, WA, Seattle",
+    "posted": "December 28, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10638236/principal-applied-scientist-amazon-customer-service",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-29T06:58:49.416202+00:00",
+    "emailed_utc": "2026-12-29T06:58:49.416202+00:00"
   }
 ]
