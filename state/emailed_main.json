@@ -65245,5 +65245,83 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-29T06:58:49.416202+00:00",
     "emailed_utc": "2026-12-29T06:58:49.416202+00:00"
+  },
+  {
+    "job_id": "amazon:8ba73c7f-0469-433b-8ba0-46eb180d318e",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer - Robotics Ground Truth and Data, Fauna",
+    "location": "US, NY, New York",
+    "posted": "December 29, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10638298/software-development-engineer-robotics-ground-truth-and-data-fauna",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-29T23:29:30.234431+00:00",
+    "emailed_utc": "2026-12-29T23:29:30.234431+00:00"
+  },
+  {
+    "job_id": "amazon:eab50f71-98fb-4fdd-9b9f-f2b985797e7d",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer II, Controllership Engineering, Stores FinTech",
+    "location": "US, WA, Seattle",
+    "posted": "December 29, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10638885/software-development-engineer-ii-controllership-engineering-stores-fintech",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-29T23:29:30.234431+00:00",
+    "emailed_utc": "2026-12-29T23:29:30.234431+00:00"
+  },
+  {
+    "job_id": "amazon:d5ea373d-06b3-4c3b-bfe2-d5ea3015eeae",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer II,  Project Dawn",
+    "location": "US, WA, Seattle",
+    "posted": "December 29, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10638620/software-development-engineer-ii-project-dawn",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-29T23:29:30.234431+00:00",
+    "emailed_utc": "2026-12-29T23:29:30.234431+00:00"
+  },
+  {
+    "job_id": "microsoft:1970393557145090",
+    "pipeline": "main",
+    "platform": "microsoft",
+    "company": "Microsoft",
+    "title": "Senior Software Engineer",
+    "location": "Redmond, WA, US",
+    "posted": "2026-12-29 21:20 UTC",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557145090",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-29T23:29:30.234431+00:00",
+    "emailed_utc": "2026-12-29T23:29:30.234431+00:00"
+  },
+  {
+    "job_id": "nvidia:893399416759",
+    "pipeline": "main",
+    "platform": "nvidia",
+    "company": "NVIDIA",
+    "title": "Principal Software Engineer, Bare Metal Infrastructure \u2013 DGX Cloud",
+    "location": "Santa Clara, CA, US",
+    "posted": "2026-12-29 00:00 UTC",
+    "url": "https://nvidia.eightfold.ai/careers/job/893399416759",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-29T23:29:30.234431+00:00",
+    "emailed_utc": "2026-12-29T23:29:30.234431+00:00"
+  },
+  {
+    "job_id": "amazon:c0c2f04c-6320-4002-981c-982a583db9f0",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Senior Systems Development Engineer, RSCI Collaborative Services",
+    "location": "US, VA, Herndon",
+    "posted": "December 29, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10638922/senior-systems-development-engineer-rsci-collaborative-services",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-29T23:29:30.234431+00:00",
+    "emailed_utc": "2026-12-29T23:29:30.234431+00:00"
   }
 ]
