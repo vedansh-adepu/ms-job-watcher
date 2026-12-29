@@ -491658,5 +491658,44 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-27T13:11:29.404706+00:00",
     "emailed_utc": "2026-12-27T13:11:29.404706+00:00"
+  },
+  {
+    "job_id": "smartrecruiters:Miratech1:744000169106119",
+    "pipeline": "boards",
+    "platform": "smartrecruiters",
+    "company": "Miratech",
+    "title": "Senior Full Stack Java Engineer",
+    "location": "US, US, us",
+    "posted": "2026-12-28T11:49:27.361Z",
+    "url": "https://jobs.smartrecruiters.com/Miratech1",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-29T07:00:32.783880+00:00",
+    "emailed_utc": "2026-12-29T07:00:32.783880+00:00"
+  },
+  {
+    "job_id": "greenhouse:omadahealth:8264986",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Omada Health",
+    "title": "Director, Clinical & Product Analytics",
+    "location": "Remote, USA",
+    "posted": "2026-12-28T18:42:11-05:00",
+    "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8264986",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-29T07:00:32.783880+00:00",
+    "emailed_utc": "2026-12-29T07:00:32.783880+00:00"
+  },
+  {
+    "job_id": "greenhouse:omadahealth:8485746",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Omada Health",
+    "title": "Senior Data Analyst, Clinical Outcomes & Value",
+    "location": "Remote, USA",
+    "posted": "2026-12-28T18:41:31-05:00",
+    "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8485746",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-29T07:00:32.783880+00:00",
+    "emailed_utc": "2026-12-29T07:00:32.783880+00:00"
   }
 ]
