@@ -493036,5 +493036,44 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-30T14:12:49.374674+00:00",
     "emailed_utc": "2026-12-30T14:12:49.374674+00:00"
+  },
+  {
+    "job_id": "greenhouse:faire:8996138002",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "faire",
+    "title": "GTM AI Engineer",
+    "location": "San Francisco, CA",
+    "posted": "2026-12-29T11:33:37-05:00",
+    "url": "https://boards.greenhouse.io/faire/jobs/8996138002?gh_jid=8996138002",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-30T21:19:13.669037+00:00",
+    "emailed_utc": "2026-12-30T21:19:13.669037+00:00"
+  },
+  {
+    "job_id": "greenhouse:flagshippioneeringinc:8995834002",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "flagshippioneeringinc",
+    "title": "Data Scientist Contractor",
+    "location": "Cambridge, MA USA",
+    "posted": "2026-12-30T10:31:45-05:00",
+    "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8995834002?gh_jid=8995834002",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-30T21:19:13.669037+00:00",
+    "emailed_utc": "2026-12-30T21:19:13.669037+00:00"
+  },
+  {
+    "job_id": "greenhouse:gusto:8243505",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Gusto",
+    "title": "Senior Staff Software Engineer, Money Group",
+    "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid",
+    "posted": "2026-12-29T11:45:39-05:00",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8243505",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-30T21:19:13.669037+00:00",
+    "emailed_utc": "2026-12-30T21:19:13.669037+00:00"
   }
 ]
