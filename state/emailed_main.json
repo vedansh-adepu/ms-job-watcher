@@ -65518,5 +65518,83 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-31T06:04:34.976171+00:00",
     "emailed_utc": "2026-12-31T06:04:34.976171+00:00"
+  },
+  {
+    "job_id": "amazon:7e61f812-821d-451d-8023-1a8ca1f9b969",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer II - Amazon MSK, Managed Streaming Kafka (MSK)",
+    "location": "US, WA, Seattle",
+    "posted": "December 31, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10640266/software-development-engineer-ii-amazon-msk-managed-streaming-kafka-msk",
+    "bucket": "yes",
+    "first_seen_utc": "2026-12-31T21:21:07.892555+00:00",
+    "emailed_utc": "2026-12-31T21:21:07.892555+00:00"
+  },
+  {
+    "job_id": "nvidia:893399525220",
+    "pipeline": "main",
+    "platform": "nvidia",
+    "company": "NVIDIA",
+    "title": "Senior Software Development Engineer in Test, Confidential Computing - SDET",
+    "location": "Santa Clara, CA, US",
+    "posted": "2026-12-31 00:00 UTC",
+    "url": "https://nvidia.eightfold.ai/careers/job/893399525220",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-31T21:21:07.892555+00:00",
+    "emailed_utc": "2026-12-31T21:21:07.892555+00:00"
+  },
+  {
+    "job_id": "amazon:98216408-f6d3-401a-851f-f1206b48445b",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ10593785",
+    "location": "US, WA, Seattle",
+    "posted": "December 31, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10640257/software-dev-engineer-ii-amz10593785",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-31T21:21:07.892555+00:00",
+    "emailed_utc": "2026-12-31T21:21:07.892555+00:00"
+  },
+  {
+    "job_id": "amazon:09ad8262-f3d5-4ee1-b69d-60c9ff7823ff",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Sr. Software Development Engineer, Leo Autopilot",
+    "location": "US, TX, Austin",
+    "posted": "December 31, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10640393/sr-software-development-engineer-leo-autopilot",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-31T21:21:07.892555+00:00",
+    "emailed_utc": "2026-12-31T21:21:07.892555+00:00"
+  },
+  {
+    "job_id": "amazon:9933fd4a-adbb-4d47-963d-b00493909066",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ10593743",
+    "location": "US, OR, Portland",
+    "posted": "December 30, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10639359/software-dev-engineer-ii-amz10593743",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-31T21:21:07.892555+00:00",
+    "emailed_utc": "2026-12-31T21:21:07.892555+00:00"
+  },
+  {
+    "job_id": "amazon:fd280159-6cd4-44c9-bde4-fdd95557feb7",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Front-End Engineer II - AMZ10608668",
+    "location": "US, NY, New York",
+    "posted": "December 30, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10639357/front-end-engineer-ii-amz10608668",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-31T21:21:07.892555+00:00",
+    "emailed_utc": "2026-12-31T21:21:07.892555+00:00"
   }
 ]
