@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31T17:31:57.185908+00:00",
+  "updated_utc": "2026-12-31T23:56:25.598678+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -6188,6 +6188,96 @@
       "first_seen_utc": "2026-12-31T07:24:36.779013+00:00",
       "last_seen_utc": "2026-12-31T07:24:36.779013+00:00",
       "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:affirmedrxpbc": {
+      "first_seen_utc": "2026-12-31T23:54:47.978650+00:00",
+      "last_seen_utc": "2026-12-31T23:54:47.978650+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:apartmenttherapymedia": {
+      "first_seen_utc": "2026-12-31T23:54:49.089558+00:00",
+      "last_seen_utc": "2026-12-31T23:54:49.089558+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:autogenai": {
+      "first_seen_utc": "2026-12-31T23:54:50.376307+00:00",
+      "last_seen_utc": "2026-12-31T23:54:50.376307+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:biomodal": {
+      "first_seen_utc": "2026-12-31T23:54:51.561514+00:00",
+      "last_seen_utc": "2026-12-31T23:54:51.561514+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:bouldercare": {
+      "first_seen_utc": "2026-12-31T23:55:00.667051+00:00",
+      "last_seen_utc": "2026-12-31T23:55:00.667051+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:cariboubiosciencesinc": {
+      "first_seen_utc": "2026-12-31T23:55:01.845137+00:00",
+      "last_seen_utc": "2026-12-31T23:55:01.845137+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:cbinsights": {
+      "first_seen_utc": "2026-12-31T23:55:02.081703+00:00",
+      "last_seen_utc": "2026-12-31T23:55:02.081703+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:fluxx": {
+      "first_seen_utc": "2026-12-31T23:56:01.777326+00:00",
+      "last_seen_utc": "2026-12-31T23:56:01.777326+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:fossainc": {
+      "first_seen_utc": "2026-12-31T23:56:02.166838+00:00",
+      "last_seen_utc": "2026-12-31T23:56:02.166838+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:fschumacherco": {
+      "first_seen_utc": "2026-12-31T23:56:02.233582+00:00",
+      "last_seen_utc": "2026-12-31T23:56:02.233582+00:00",
+      "platform": "greenhouse",
       "company": "",
       "board_url": "",
       "last_status": 404,
