@@ -493803,5 +493803,31 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-31T14:31:19.930396+00:00",
     "emailed_utc": "2026-12-31T14:31:19.930396+00:00"
+  },
+  {
+    "job_id": "greenhouse:veeamsoftware:5084583101",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Veeam Software",
+    "title": "Senior Security Engineer",
+    "location": "San Jose, CA, USA",
+    "posted": "2026-12-31T15:57:47-05:00",
+    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5084583101",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-31T21:22:50.699613+00:00",
+    "emailed_utc": "2026-12-31T21:22:50.699613+00:00"
+  },
+  {
+    "job_id": "greenhouse:voyagertechnologiesinc:4568530009",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "voyagertechnologiesinc",
+    "title": "GNC Engineer Entry Level",
+    "location": "Pittsburgh, PA",
+    "posted": "2026-12-31T09:50:48-05:00",
+    "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4568530009",
+    "bucket": "maybe",
+    "first_seen_utc": "2026-12-31T21:22:50.699613+00:00",
+    "emailed_utc": "2026-12-31T21:22:50.699613+00:00"
   }
 ]
