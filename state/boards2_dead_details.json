@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31T00:05:19.754396+00:00",
+  "updated_utc": "2026-12-31T07:24:47.419682+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -6089,6 +6089,105 @@
       "first_seen_utc": "2026-12-31T00:04:03.892515+00:00",
       "last_seen_utc": "2026-12-31T00:04:03.892515+00:00",
       "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:tribalscale": {
+      "first_seen_utc": "2026-12-31T07:23:25.892329+00:00",
+      "last_seen_utc": "2026-12-31T07:23:25.892329+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:venturatravel": {
+      "first_seen_utc": "2026-12-31T07:23:26.625479+00:00",
+      "last_seen_utc": "2026-12-31T07:23:26.625479+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:verygoodventures": {
+      "first_seen_utc": "2026-12-31T07:23:26.784244+00:00",
+      "last_seen_utc": "2026-12-31T07:23:26.784244+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:biodigital": {
+      "first_seen_utc": "2026-12-31T07:23:39.776034+00:00",
+      "last_seen_utc": "2026-12-31T07:23:39.776034+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:connext-network": {
+      "first_seen_utc": "2026-12-31T07:23:50.117435+00:00",
+      "last_seen_utc": "2026-12-31T07:23:50.117435+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:cybourn": {
+      "first_seen_utc": "2026-12-31T07:23:51.622508+00:00",
+      "last_seen_utc": "2026-12-31T07:23:51.622508+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:marcopolo": {
+      "first_seen_utc": "2026-12-31T07:24:13.911208+00:00",
+      "last_seen_utc": "2026-12-31T07:24:13.911208+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:metawealth": {
+      "first_seen_utc": "2026-12-31T07:24:14.464371+00:00",
+      "last_seen_utc": "2026-12-31T07:24:14.464371+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:seedify-fund": {
+      "first_seen_utc": "2026-12-31T07:24:24.473006+00:00",
+      "last_seen_utc": "2026-12-31T07:24:24.473006+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:slangai": {
+      "first_seen_utc": "2026-12-31T07:24:26.309188+00:00",
+      "last_seen_utc": "2026-12-31T07:24:26.309188+00:00",
+      "platform": "lever",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "lever:teller": {
+      "first_seen_utc": "2026-12-31T07:24:36.779013+00:00",
+      "last_seen_utc": "2026-12-31T07:24:36.779013+00:00",
+      "platform": "lever",
       "company": "",
       "board_url": "",
       "last_status": 404,
