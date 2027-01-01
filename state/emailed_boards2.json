@@ -229773,5 +229773,44 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-31T23:56:25.410634+00:00",
     "emailed_utc": "2026-12-31T23:56:25.410634+00:00"
+  },
+  {
+    "job_id": "greenhouse:luminishealth:5490836008",
+    "pipeline": "boards2",
+    "platform": "greenhouse",
+    "company": "luminishealth",
+    "title": "Biomedical Engineering Tech II",
+    "location": "Lanham, MD",
+    "posted": "2026-12-31T15:40:29-05:00",
+    "url": "https://boards.greenhouse.io/luminishealth/jobs/5490836008?gh_jid=5490836008",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T07:42:27.013472+00:00",
+    "emailed_utc": "2027-01-01T07:42:27.013472+00:00"
+  },
+  {
+    "job_id": "greenhouse:neweratech:8997844002",
+    "pipeline": "boards2",
+    "platform": "greenhouse",
+    "company": "neweratech",
+    "title": "Network Security Engineer Level 2",
+    "location": "Kinston, NC",
+    "posted": "2026-12-31T09:03:27-05:00",
+    "url": "https://job-boards.greenhouse.io/neweratech/jobs/8997844002",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T07:42:27.013472+00:00",
+    "emailed_utc": "2027-01-01T07:42:27.013472+00:00"
+  },
+  {
+    "job_id": "greenhouse:rushstreetinteractive:6304189004",
+    "pipeline": "boards2",
+    "platform": "greenhouse",
+    "company": "rushstreetinteractive",
+    "title": "Principal Engineer, AI Agents, Harnesses and Applied AI",
+    "location": "USA - Remote",
+    "posted": "2026-12-28T17:36:18-05:00",
+    "url": "https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6304189004",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T07:42:27.013472+00:00",
+    "emailed_utc": "2027-01-01T07:42:27.013472+00:00"
   }
 ]
