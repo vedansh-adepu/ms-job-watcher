@@ -65661,5 +65661,18 @@
     "bucket": "maybe",
     "first_seen_utc": "2027-01-01T06:40:14.682088+00:00",
     "emailed_utc": "2027-01-01T06:40:14.682088+00:00"
+  },
+  {
+    "job_id": "amazon:02b1e7c5-50e1-464e-86f7-7ae00861f328",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Engineer, Textract Engineering",
+    "location": "US, WA, Bellevue",
+    "posted": "January  1, 2027",
+    "url": "https://www.amazon.jobs/en/jobs/10635424/software-development-engineer-textract-engineering",
+    "bucket": "yes",
+    "first_seen_utc": "2027-01-01T23:31:02.421209+00:00",
+    "emailed_utc": "2027-01-01T23:31:02.421209+00:00"
   }
 ]
