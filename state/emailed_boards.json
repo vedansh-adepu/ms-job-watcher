@@ -493920,5 +493920,31 @@
     "bucket": "maybe",
     "first_seen_utc": "2027-01-01T17:20:27.921292+00:00",
     "emailed_utc": "2027-01-01T17:20:27.921292+00:00"
+  },
+  {
+    "job_id": "greenhouse:dropbox:8522670",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Dropbox",
+    "title": "Infrastructure Software Engineer, Fleet Automation",
+    "location": "Remote - US: Select locations",
+    "posted": "2027-01-01T03:07:31-05:00",
+    "url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T23:33:13.189694+00:00",
+    "emailed_utc": "2027-01-01T23:33:13.189694+00:00"
+  },
+  {
+    "job_id": "greenhouse:godaddy:8008794003",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "GoDaddy",
+    "title": "Senior Software Engineer (Backend) - ML and Experimentation",
+    "location": "United States",
+    "posted": "2026-12-31T11:03:34-05:00",
+    "url": "https://careers.godaddy/jobs?gh_jid=8008794003",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T23:33:13.189694+00:00",
+    "emailed_utc": "2027-01-01T23:33:13.189694+00:00"
   }
 ]
