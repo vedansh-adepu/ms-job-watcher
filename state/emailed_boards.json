@@ -493855,5 +493855,70 @@
     "bucket": "maybe",
     "first_seen_utc": "2027-01-01T06:44:36.903237+00:00",
     "emailed_utc": "2027-01-01T06:44:36.903237+00:00"
+  },
+  {
+    "job_id": "greenhouse:accenturefederalservices:4739159006",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Accenture Federal Services",
+    "title": "Data Scientist",
+    "location": "Washington, DC",
+    "posted": "2026-12-30T14:02:55-05:00",
+    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4739159006?gh_jid=4739159006",
+    "bucket": "yes",
+    "first_seen_utc": "2027-01-01T17:20:27.921292+00:00",
+    "emailed_utc": "2027-01-01T17:20:27.921292+00:00"
+  },
+  {
+    "job_id": "greenhouse:accenturefederalservices:4739336006",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Accenture Federal Services",
+    "title": "A&A Engineer",
+    "location": "Charleston, SC",
+    "posted": "2026-12-30T19:10:09-05:00",
+    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4739336006?gh_jid=4739336006",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T17:20:27.921292+00:00",
+    "emailed_utc": "2027-01-01T17:20:27.921292+00:00"
+  },
+  {
+    "job_id": "greenhouse:accenturefederalservices:4739301006",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Accenture Federal Services",
+    "title": "SailPoint Developer",
+    "location": "Fort Belvoir, VA",
+    "posted": "2026-12-30T14:53:10-05:00",
+    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4739301006?gh_jid=4739301006",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T17:20:27.921292+00:00",
+    "emailed_utc": "2027-01-01T17:20:27.921292+00:00"
+  },
+  {
+    "job_id": "greenhouse:accenturefederalservices:4739241006",
+    "pipeline": "boards",
+    "platform": "greenhouse",
+    "company": "Accenture Federal Services",
+    "title": "Sr. Pega Developer",
+    "location": "Washington, DC",
+    "posted": "2026-12-30T10:31:49-05:00",
+    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4739241006?gh_jid=4739241006",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T17:20:27.921292+00:00",
+    "emailed_utc": "2027-01-01T17:20:27.921292+00:00"
+  },
+  {
+    "job_id": "workday:capitalone:Capital_One:req:R1007553",
+    "pipeline": "boards",
+    "platform": "workday",
+    "company": "Capital One",
+    "title": "Senior Data Analyst -Commercial Bank",
+    "location": "McLean, VA",
+    "posted": "Posted 2 Days Ago",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Data-Analyst--Commercial-Bank_R1007553-1",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T17:20:27.921292+00:00",
+    "emailed_utc": "2027-01-01T17:20:27.921292+00:00"
   }
 ]
