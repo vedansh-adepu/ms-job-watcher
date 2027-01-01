@@ -65596,5 +65596,70 @@
     "bucket": "maybe",
     "first_seen_utc": "2026-12-31T21:21:07.892555+00:00",
     "emailed_utc": "2026-12-31T21:21:07.892555+00:00"
+  },
+  {
+    "job_id": "amazon:a439d6c4-886a-48b7-9160-2411264ce491",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Full Stack Software Engineer, AWS Data Center Engineering",
+    "location": "US, WA, Seattle",
+    "posted": "December 21, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10634491/full-stack-software-engineer-aws-data-center-engineering",
+    "bucket": "yes",
+    "first_seen_utc": "2027-01-01T06:40:14.682088+00:00",
+    "emailed_utc": "2027-01-01T06:40:14.682088+00:00"
+  },
+  {
+    "job_id": "nvidia:893397235051",
+    "pipeline": "main",
+    "platform": "nvidia",
+    "company": "NVIDIA",
+    "title": "Senior Software Development Engineer in Test - Datacenter Server OS",
+    "location": "Santa Clara, CA, US",
+    "posted": "2026-12-31 00:00 UTC",
+    "url": "https://nvidia.eightfold.ai/careers/job/893397235051",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T06:40:14.682088+00:00",
+    "emailed_utc": "2027-01-01T06:40:14.682088+00:00"
+  },
+  {
+    "job_id": "amazon:049936c2-c5d1-4ce0-bc27-0c4ca1a7d430",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Forward Deployed Engineer (L5), Forward Deployed Engineering ",
+    "location": "US, VA, Arlington",
+    "posted": "December 29, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10633941/forward-deployed-engineer-l5-forward-deployed-engineering",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T06:40:14.682088+00:00",
+    "emailed_utc": "2027-01-01T06:40:14.682088+00:00"
+  },
+  {
+    "job_id": "amazon:dba333b3-f548-4661-894b-478c7e492870",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Software Development Manager, Software Defined Network Control Plane ",
+    "location": "US, WA, Redmond",
+    "posted": "December 31, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10629038/software-development-manager-software-defined-network-control-plane",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T06:40:14.682088+00:00",
+    "emailed_utc": "2027-01-01T06:40:14.682088+00:00"
+  },
+  {
+    "job_id": "amazon:e8af40d5-ed66-4445-bdbb-0c1043def599",
+    "pipeline": "main",
+    "platform": "amazon",
+    "company": "Amazon",
+    "title": "Sr. Software Dev Engineer, Amazon Leo Networking Software",
+    "location": "US, WA, Redmond",
+    "posted": "December 31, 2026",
+    "url": "https://www.amazon.jobs/en/jobs/10628345/sr-software-dev-engineer-amazon-leo-networking-software",
+    "bucket": "maybe",
+    "first_seen_utc": "2027-01-01T06:40:14.682088+00:00",
+    "emailed_utc": "2027-01-01T06:40:14.682088+00:00"
   }
 ]
