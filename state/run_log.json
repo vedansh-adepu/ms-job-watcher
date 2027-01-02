@@ -1,20 +1,5 @@
 [
   {
-    "ts": "2026-09-22T12:04Z",
-    "mode": "boards",
-    "per_source": {
-      "greenhouse": {
-        "fetched": 55355,
-        "title_ok": 8480,
-        "loc_ok": 3655,
-        "new": 48,
-        "emailed": 48
-      }
-    },
-    "duration_s": 42.8,
-    "cursor": 2000
-  },
-  {
     "ts": "2026-09-22T12:20Z",
     "mode": "boards",
     "per_source": {
@@ -29687,5 +29672,21 @@
     },
     "duration_s": 109.7,
     "cursor": 4000
+  },
+  {
+    "ts": "2027-01-02T16:42Z",
+    "mode": "boards",
+    "per_source": {
+      "workday": {
+        "fetched": 500,
+        "title_ok": 0,
+        "loc_ok": 0,
+        "new": 0,
+        "emailed": 0,
+        "errors": 19
+      }
+    },
+    "duration_s": 25.3,
+    "cursor": 1540
   }
 ]
