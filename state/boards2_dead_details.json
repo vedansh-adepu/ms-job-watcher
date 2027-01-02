@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-02T07:11:23.470688+00:00",
+  "updated_utc": "2027-01-02T16:39:05.037945+00:00",
   "dead_details": {
     "lever:livechatinc": {
       "first_seen_utc": "2026-07-01T19:31:29.430568+00:00",
@@ -6385,6 +6385,60 @@
     "greenhouse:focused": {
       "first_seen_utc": "2027-01-02T07:11:01.530221+00:00",
       "last_seen_utc": "2027-01-02T07:11:01.530221+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:inflect": {
+      "first_seen_utc": "2027-01-02T16:37:15.446752+00:00",
+      "last_seen_utc": "2027-01-02T16:37:15.446752+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:kalvistapharmaceuticals": {
+      "first_seen_utc": "2027-01-02T16:37:15.981675+00:00",
+      "last_seen_utc": "2027-01-02T16:37:15.981675+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:pzenainvestmentmanagement": {
+      "first_seen_utc": "2027-01-02T16:38:02.755524+00:00",
+      "last_seen_utc": "2027-01-02T16:38:02.755524+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:rdstation": {
+      "first_seen_utc": "2027-01-02T16:38:02.979392+00:00",
+      "last_seen_utc": "2027-01-02T16:38:02.979392+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:rdsourcing": {
+      "first_seen_utc": "2027-01-02T16:38:02.982684+00:00",
+      "last_seen_utc": "2027-01-02T16:38:02.982684+00:00",
+      "platform": "greenhouse",
+      "company": "",
+      "board_url": "",
+      "last_status": 404,
+      "last_error": "HTTP 404/410 (board not found)"
+    },
+    "greenhouse:terrabis": {
+      "first_seen_utc": "2027-01-02T16:39:02.293668+00:00",
+      "last_seen_utc": "2027-01-02T16:39:02.293668+00:00",
       "platform": "greenhouse",
       "company": "",
       "board_url": "",
